@@ -157,9 +157,14 @@ export function animarPortada(lienzo) {
    ============================================================== */
 const FICHAS = [
   { sprite: "jose_quieto", nombre: "José", texto: "Tú. Corre, salta y responde." },
-  { sprite: "gaviota", nombre: "Gaviota Regatona", texto: "Quiere llevarse todas las alternativas a la vez." },
-  { sprite: "contenedor", nombre: "Contenedor Colado", texto: "Cree que lo que más entra es lo que más deja." },
-  { sprite: "pulpo", nombre: "El Pulpo Sumador", texto: "Jefe del puerto: suma todo lo que dejaste de lado." },
+  { sprite: "gaviota", nombre: "La Gaviota que Cree que Economizar es Ahorrar", texto: "Callao: economizar no es guardar la plata, es usarla de la mejor manera. Si lo que más conviene es gastarla toda, economizar es gastarla toda." },
+  { sprite: "brujula", nombre: "La Brújula que Apunta a la Segunda Mejor", texto: "Usa la definición 2 del costo de oportunidad, que solo acierta cuando ya se eligió la mejor opción. La definición de oro es la mejor de las DEJADAS DE LADO." },
+  { sprite: "contenedor", nombre: "El Contenedor que Suma lo que No Se Suma", texto: "Apila todas las alternativas descartadas y las suma. No se puede: nadie hace dos cosas a la vez, así que solo se sacrifica UNA." },
+  { sprite: "barril", nombre: "El Barril que Solo Mira lo que Entra", texto: "Compara ingresos en vez de beneficios contables. El restaurante criollo trae S/ 5 000, el ingreso más alto, y aun así deja menos que el chifa." },
+  { sprite: "ancla", nombre: "El Ancla que No Resta el Costo de Oportunidad", texto: "Se queda en el beneficio contable y nunca llega al económico. El beneficio económico es lo que sirve para juzgar la decisión, no para contar la plata." },
+  { sprite: "chaleco", nombre: "El Chaleco que Cree que Ganar Plata es Decidir Bien", texto: "Parodi ganó S/ 11 000 con la droguería y aun así se equivocó: su beneficio económico es −1 000 porque de profe UP sacaba 12 000." },
+  { sprite: "submarino", nombre: "El Submarino que Suma los Empates", texto: "Cuando CR7 y Mbappé empatan en 999 útiles, suma los dos. El valor del costo de oportunidad es 999 y no se puede decir cuál es, pero es uno solo." },
+  { sprite: "pulpo", nombre: "El Pulpo que Cree que lo Gratis No Cuesta", texto: "Jefe del Callao: jura que si no se gastó un sol no hay nada que descontar. Pero el costo económico es el costo contable MÁS el de oportunidad, y siempre hay costo de oportunidad." },
   { sprite: "paloma", nombre: "Paloma Presumida", texto: "Confunde ingresos con beneficios." },
   { sprite: "combi", nombre: "La Combi Indecisa", texto: "Jefa del malecón: nunca escoge su ruta." },
   { sprite: "cuy", nombre: "Cuy Regateador", texto: "Confunde la demanda con la cantidad demandada." },

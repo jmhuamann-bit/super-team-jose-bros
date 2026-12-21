@@ -26,13 +26,31 @@ export const TEMAS = {
      ========================================================= */
   puerto: {
     nombre: "Puerto",
-    cielo: [[0, "#1b2b52"], [0.45, "#3f5f8f"], [0.75, "#c98a5e"], [1, "#f2c078"]],
+    // Los dos primeros tramos son el atardecer del Callao de siempre y NO se
+    // tocaron. Lo que cambia es de 0.79 para abajo: eso queda tapado por la
+    // franja del mar (y 300-384) y por el muelle, así que solo se ve POR LOS
+    // HUECOS del piso. Antes ahí asomaba el naranja del final del degradado y
+    // un pozo se leía como un bloque de arena macizo en vez de un vacío.
+    cielo: [[0, "#1b2b52"], [0.45, "#3f5f8f"], [0.75, "#c98a5e"], [0.79, "#2a3346"], [1, "#101826"]],
     suelo: { cara: "#5d6b78", borde: "#8fa3b0", tierra: "#3b4650", plataforma: "#c96a3c", plataformaBorde: "#e89a63" },
     acento: "#38bdf8",
-    bichos: ["gaviota", "ancla", "contenedor"],
-    nombresBichos: ["Gaviota Regatona", "Ancla Terca", "Contenedor Colado"],
+    bichos: ["gaviota", "brujula", "contenedor", "barril", "ancla", "chaleco", "submarino"],
+    nombresBichos: [
+      "La Gaviota que Cree que Economizar es Ahorrar",
+      "La Brújula que Apunta a la Segunda Mejor",
+      "El Contenedor que Suma lo que No Se Suma",
+      "El Barril que Solo Mira lo que Entra",
+      "El Ancla que No Resta el Costo de Oportunidad",
+      "El Chaleco que Cree que Ganar Plata es Decidir Bien",
+      "El Submarino que Suma los Empates",
+    ],
+    // el puerto no tenía `andares` y por eso sus siete bichos caminaban
+    // todos igual. La gaviota va de patrulla a propósito: es el primer
+    // bicho de todo el juego y no conviene que el alumno estrene el
+    // curso persiguiendo algo que vuela.
+    andares: ["patrulla", "guardia", "patrulla", "salta", "guardia", "vuela", "veloz"],
     jefe: "pulpo",
-    nombreJefe: "El Pulpo Sumador",
+    nombreJefe: "El Pulpo que Cree que lo Gratis No Cuesta",
 
     fondo(ctx, cam, t) {
       // mar al fondo

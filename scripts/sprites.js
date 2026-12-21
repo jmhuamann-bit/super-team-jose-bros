@@ -4763,6 +4763,70 @@ const PIGOU = [    // jefe: el gobernador de la colonia, que cobra impuestos y r
 const P_PIGOU = { k: "#1a1410", s: "#2a2a30", y: "#f2d24a", p: "#e8b896", w: "#ffffff", v: "#4a6a3a" };
 
 
+const BRUJULA = [    // la brújula: usa la definición 2 y señala la segunda mejor, no la mejor dejada de lado (14 × 12)
+  "...kkkkkkkk...",
+  "..kooooooook..",
+  ".kooowrrwoook.",
+  "koowwwrrwwwook",
+  "koowwwrrwwwook",
+  "kowkwwkkwwkwok",
+  "kowwwwsswwwwok",
+  "koowwwsswwwook",
+  "koowwwsswwwook",
+  ".kooowwwwoook.",
+  "..kttttttttk..",
+  "...kkkkkkkk...",
+];
+const P_BRUJULA = { k: "#241c10", o: "#c8922e", t: "#8a6218", w: "#e0cfa4", r: "#d03a2a", s: "#6a7280" };
+
+const BARRIL = [    // el barril: mira el ingreso y se olvida del costo contable (14 × 12)
+  "....kkbbkk....",
+  "...kbcbbcbk...",
+  "..kiiiiiiiik..",
+  ".kcbbcbbcbbck.",
+  ".kcbbcbbcbbck.",
+  ".kcbkcbbckbck.",
+  ".kcbbcbbcbbck.",
+  ".kcbbttttbbck.",
+  ".kcbbcbbcbbck.",
+  "..kiiiiiiiik..",
+  "..kbbcbbcbbk..",
+  "...kbcbbcbk...",
+];
+const P_BARRIL = { k: "#1e1812", b: "#6e4420", c: "#8a5a30", i: "#38333a", t: "#3a2410" };
+
+const SUBMARINO = [    // el submarino (el Abtao): suma los empates en vez de tomar una sola alternativa (14 × 12)
+  ".......kkk....",
+  "......kyyyk...",
+  ".....kkykk....",
+  "....kyyyyyk...",
+  "....kykykyk...",
+  "....kyyyyyk...",
+  "kkkkhyyyyyhkk.",
+  "yyhhhhhhhhhhhk",
+  "yyhwwhhhhhhwhk",
+  "yydddddddddddk",
+  "kkkkdddddddkk.",
+  "....kkkkkkk...",
+];
+const P_SUBMARINO = { k: "#14161c", h: "#2e333c", d: "#1c2026", y: "#d8e04a", w: "#9fd8e8" };
+
+const CHALECO = [    // el chaleco: cree que ganar plata y decidir bien son lo mismo (14 × 12)
+  ".koook..koook.",
+  ".koook..koook.",
+  "kooook..kooook",
+  "koooookkoooook",
+  "kooooooooooook",
+  "kookooooookook",
+  "kooooooooooook",
+  "kssssssssssssk",
+  "kooooooooooook",
+  "koooooppoooook",
+  "kppppppppppppk",
+  ".kkkkkkkkkkkk.",
+];
+const P_CHALECO = { k: "#20240e", o: "#b4d62e", p: "#7a9418", s: "#3c4a20" };
+
 /* ---------------------------------------------------------------
    REGISTRO Y COCINADO
    --------------------------------------------------------------- */
@@ -4775,6 +4839,10 @@ const DEFINICIONES = {
   ancla:        [ANCLA, P_ANCLA],
   contenedor:   [CONTENEDOR, P_CONTE],
   pulpo:        [PULPO, P_PULPO],
+  brujula:      [BRUJULA, P_BRUJULA],
+  barril:       [BARRIL, P_BARRIL],
+  submarino:    [SUBMARINO, P_SUBMARINO],
+  chaleco:      [CHALECO, P_CHALECO],
   paloma:       [PALOMA, P_PALOMA],
   cometa:       [COMETA, P_COMETA],
   cono:         [CONO, P_CONO],

@@ -11,7 +11,7 @@
       "seccion": "PC1",
       "seccionNota": "Oferta, demanda, equilibrio y elasticidades",
       "retos": 8,
-      "duracion": "3 min",
+      "duracion": "4 min",
       "abierto": true,
       "mapa": "levels/level1.json",
       "preguntas": "questions/level1_questions.json"
