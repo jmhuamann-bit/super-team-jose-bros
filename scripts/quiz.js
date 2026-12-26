@@ -35,6 +35,38 @@ function barraDificultad(nivel) {
 }
 
 /**
+ * Cuadro de doble entrada para las preguntas que comparan alternativas.
+ * Es opcional: sin `pregunta.tabla` devuelve "" y la tarjeta sale igual
+ * que siempre. Se usa cuando los datos solo se entienden comparándolos;
+ * para dos o tres cifras sueltas basta el enunciado.
+ *
+ * @param {{titulo?:string, columnas?:string[], filas:string[][]}} t
+ *        `columnas[0]` es la esquina vacía y `filas[i][0]` el nombre de
+ *        la fila; el resto son las celdas, en el mismo orden.
+ */
+function tablaDato(t) {
+  if (!t || !Array.isArray(t.filas) || t.filas.length === 0) return "";
+  const col = Array.isArray(t.columnas) ? t.columnas : [];
+  const cabecera = col.length
+    ? `<thead><tr>${col.map((c, i) => i === 0
+        ? `<td class="esquina">${escapar(c)}</td>`
+        : `<th scope="col">${escapar(c)}</th>`).join("")}</tr></thead>`
+    : "";
+  const cuerpo = t.filas.map((f) => `<tr>
+          <th scope="row">${escapar(f[0])}</th>
+          ${f.slice(1).map((c) => `<td>${escapar(c)}</td>`).join("")}
+        </tr>`).join("");
+  return `
+    <div class="envoltura-tabla">
+      <table class="tabla-dato">
+        ${t.titulo ? `<caption>${escapar(t.titulo)}</caption>` : ""}
+        ${cabecera}
+        <tbody>${cuerpo}</tbody>
+      </table>
+    </div>`;
+}
+
+/**
  * Muestra una pregunta de opción múltiple.
  * @param {object} datos  { pregunta, nombre, sprite, esJefe, paso, total }
  * @param {function} alTerminar  recibe true si acertó
@@ -52,6 +84,7 @@ export function mostrarPregunta(datos, alTerminar) {
     </div>
     <div class="bicho-nombre"><span id="q-sprite"></span><b>${escapar(nombre)}</b></div>
     <p class="enunciado">${escapar(pregunta.enunciado)}</p>
+    ${tablaDato(pregunta.tabla)}
     <div class="opciones">
       ${pregunta.opciones.map((o, i) => `
         <button class="opcion" data-i="${i}">

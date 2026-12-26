@@ -95,7 +95,33 @@
     {
       "id": "l2-q8",
       "nivel": "aplicacion",
-      "enunciado": "JEFE 1/3 — El Gremio ve los dos meses de veda como pura pérdida. El ministro les pasa el ingreso por conchas negras, mes a mes:\n\n• Aceptando la veda: 0 · 0 · 35 · 35\n• Sin aceptarla: 20 · 15 · 10 · 5\n\nEl pescado deja 15 al mes en los dos casos. ¿Les conviene aceptar?",
+      "enunciado": "JEFE 1/3 — El Gremio ve los dos meses de veda como pura pérdida. El ministro les pasa lo que entra en los cuatro meses, y les recuerda que el pescado deja 15 al mes en los dos casos.\n\n¿Les conviene aceptar?",
+      "tabla": {
+        "titulo": "Ingreso por conchas negras (S/ miles)",
+        "columnas": [
+          "",
+          "Mes 1",
+          "Mes 2",
+          "Mes 3",
+          "Mes 4"
+        ],
+        "filas": [
+          [
+            "Aceptando la veda",
+            "0",
+            "0",
+            "35",
+            "35"
+          ],
+          [
+            "Sin aceptarla",
+            "20",
+            "15",
+            "10",
+            "5"
+          ]
+        ]
+      },
       "opciones": [
         "Sí: en los cuatro meses juntos deja 70 contra 50",
         "No: los dos primeros meses no les entra nada",

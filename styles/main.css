@@ -233,6 +233,38 @@ body.tactil .mandos{display:flex}
 .bicho-nombre canvas{image-rendering:pixelated;width:48px;height:48px}
 .bicho-nombre b{font-family:var(--display);font-size:20px;letter-spacing:.03em;color:var(--fucsia);font-weight:400}
 .enunciado{margin:0;font-size:17px;white-space:pre-line}
+/* --- cuadro de doble entrada dentro de una pregunta ---------------------
+   Mismos bordes y mismo relleno que .opcion, para que se lea como parte de
+   la tarjeta y no como algo pegado. Las cifras van en --dato (monoespaciada)
+   para que las columnas queden a plomo. */
+.envoltura-tabla{overflow-x:auto}
+.tabla-dato{
+  border-collapse:collapse;width:100%;
+  border:3px solid var(--borde);background:var(--panel);
+  font-family:var(--dato);font-size:13.5px;
+}
+.tabla-dato caption{
+  caption-side:top;text-align:left;padding:0 0 7px;
+  font-family:var(--dato);font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--cyan);
+}
+.tabla-dato th,.tabla-dato td{border:2px solid var(--borde);padding:7px 10px}
+.tabla-dato thead th{
+  color:var(--cyan);font-weight:400;text-align:center;
+  letter-spacing:.06em;background:#1a1640;white-space:nowrap;
+}
+.tabla-dato .esquina{background:#1a1640}
+.tabla-dato tbody th{
+  text-align:left;font-weight:400;color:var(--tinta);background:#1a1640;
+  font-family:var(--texto);font-size:14px;
+}
+.tabla-dato tbody td{text-align:center;color:var(--tinta)}
+.tabla-dato tbody tr:nth-child(even) td{background:#262158}
+@media (max-width:520px){
+  .tabla-dato{font-size:12.5px}
+  .tabla-dato th,.tabla-dato td{padding:4px 5px}
+  .tabla-dato tbody th{font-size:13px}
+}
 .opciones{display:flex;flex-direction:column;gap:8px}
 .opcion{
   display:flex;gap:10px;align-items:flex-start;text-align:left;
