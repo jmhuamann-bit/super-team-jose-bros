@@ -1,138 +1,135 @@
 {
-  "nivel": "level2",
-  "clase": "Clase 02 · Ejercicios de costo de oportunidad",
-  "fuente": "Colección de problemas de costo de oportunidad — Economía General I",
   "preguntasJefe": 3,
   "preguntas": [
     {
       "id": "l2-q1",
-      "nivel": "reconocimiento",
-      "enunciado": "La recetita para resolver problemas de costo de oportunidad.\n\n¿Cuál es el PRIMER paso?",
+      "nivel": "comprension",
+      "enunciado": "Lucía se ganó una entrada a Katy Perry: gratis, con transporte pagado y sin poder revenderla.\n\n¿Su costo de oportunidad de ir es cero?",
       "opciones": [
-        "Identificar cuántas opciones tienes",
-        "Hallar el beneficio económico",
-        "Calcular el costo de oportunidad",
-        "Opinar si la decisión fue correcta"
+        "Sí, porque la entrada fue un regalo y no le costó nada",
+        "Sí, porque como no la puede revender no renuncia a dinero",
+        "No, es lo que deja de ganar al no ir a ver a Nicky Jam",
+        "No, pero solo cuenta el transporte que igual tendría que pagar"
       ],
-      "correcta": 0,
-      "explicacion": "Primero se cuentan las opciones. Recién después vienen los ingresos y costos de cada una, el beneficio contable, la elección, el costo de oportunidad y el beneficio económico."
+      "correcta": 2,
+      "explicacion": "Que la entrada sea un regalo no borra lo que dejas de lado. El costo de oportunidad es la mejor alternativa sacrificada: ir a Nicky Jam. Vale lo que Lucía está dispuesta a pagar menos lo que le costaría (500 − 300 − 100 = 100)."
     },
     {
       "id": "l2-q2",
-      "nivel": "reconocimiento",
-      "enunciado": "¿Cómo se calcula el BENEFICIO CONTABLE (o neto)?",
+      "nivel": "comprension",
+      "enunciado": "Los papás de Luis ya pagaron el año de la UP y la universidad no devuelve el dinero.\n\n¿Ese pago entra en su decisión de quedarse o irse?",
       "opciones": [
-        "Ingreso contable − costo de oportunidad",
-        "Ingreso contable − costo contable",
-        "Ingreso contable + costo contable",
-        "Costo contable + costo de oportunidad"
+        "No, es plata que ya no vuelve haga lo que haga: costo hundido",
+        "Sí, es el costo de estudiar, así que entra completo en la cuenta",
+        "Sí, pero solo la parte del año que todavía no ha cursado",
+        "No, porque lo que pagan los padres nunca entra en la cuenta"
       ],
-      "correcta": 1,
-      "explicacion": "Beneficio contable = ingreso contable − costo contable. Es la plata que entra menos la plata que sale."
+      "correcta": 0,
+      "explicacion": "Es un COSTO HUNDIDO: ya se pagó y no se recupera, así que es igual en las dos alternativas y no debe pesar en la decisión. Ojo que Luis se equivoca dos veces: también dice que 301 y 300 lo dejan indiferente, cuando 301 es mayor."
     },
     {
       "id": "l2-q3",
-      "nivel": "reconocimiento",
-      "enunciado": "¿Y el BENEFICIO ECONÓMICO?",
+      "nivel": "comprension",
+      "enunciado": "Un vendedor pone su restaurante en un local que ya es suyo, así que no paga alquiler. Alquilarlo le dejaría S/ 5 000.\n\n¿Usarlo le cuesta algo?",
       "opciones": [
-        "La suma de los beneficios de todas las alternativas",
-        "Ingreso contable − costo contable",
-        "Costo contable + costo de oportunidad",
-        "Beneficio contable de la opción elegida − costo de oportunidad"
+        "No, el local es suyo, así que usarlo le sale completamente gratis",
+        "Sí, los S/ 5 000 de alquiler que deja de cobrar por ocuparlo",
+        "No, eso contaría solamente si tuviera que pagar un alquiler",
+        "Sí, pero recién el día que decida vender el local a un tercero"
       ],
-      "correcta": 3,
-      "explicacion": "El beneficio económico descuenta además lo que sacrificaste, por eso sirve para juzgar la decisión. (La tercera opción es el costo económico.)"
+      "correcta": 1,
+      "explicacion": "Lo que ya es tuyo también tiene costo de oportunidad. Al meter su restaurante ahí renuncia a los S/ 5 000 del alquiler, y ese monto entra como costo aunque nunca salga de su bolsillo."
     },
     {
       "id": "l2-q4",
-      "nivel": "comprension",
-      "enunciado": "CASO 1B. Lord Parodi evalúa tres caminos:\n\na) Profe de la uni: 13 000 de ingresos, 1 000 de gasolina\nb) Cafetería: 15 000 de ingresos, 5 000 de alquiler\nc) Droguería: 20 000 de ingresos, 9 000 de inversión\n\n¿Cuál es el beneficio contable de la DROGUERÍA?",
+      "nivel": "aplicacion",
+      "enunciado": "Anny deja de cocinar y pasa a comprar menú. El menú cuesta S/ 20, los insumos S/ 8, y su hora de cocina la valora en S/ 15.\n\n¿Hizo bien?",
       "opciones": [
-        "20 000",
-        "9 000",
-        "11 000",
-        "12 000"
+        "Sí, cocinar le cuesta 8 + 15 = 23, más que los 20 del menú",
+        "No, cocinar le cuesta solo los 8 de insumos, que es menos",
+        "No, porque termina gastando los 20 del menú más los 8 de insumos",
+        "Sí, pero únicamente si dejara de valorar su hora en 15 soles"
       ],
-      "correcta": 2,
-      "explicacion": "20 000 − 9 000 = 11 000. Otra vez la opción con más ingresos no es la que más beneficio deja."
+      "correcta": 0,
+      "explicacion": "Tu hora vale. Cocinar cuesta 8 de insumos + 15 de la hora = 23, contra 20 del menú: comprar es lo racional. Y si además disfrutara cocinando por 5, el costo baja a 18 y la decisión se da vuelta."
     },
     {
       "id": "l2-q5",
       "nivel": "comprension",
-      "enunciado": "CASO 1B (beneficios contables: profe de la uni 12 000 · cafetería 10 000 · droguería 11 000).\n\nParodi eligió la droguería. ¿Cuál es su costo de oportunidad?",
+      "enunciado": "La empresa C le paga menos a Leonardo, pero su bus lo deja leer en el camino, y esa tranquilidad la valora en S/ 1 000.\n\n¿Entran esos S/ 1 000?",
       "opciones": [
-        "10 000 (la cafetería)",
-        "11 000 (la droguería)",
-        "12 000 (seguir de profe de la uni)",
-        "22 000 (las dos que dejó)"
+        "No, en la cuenta solo entra lo que de verdad llega al bolsillo del mes",
+        "No, porque la tranquilidad de leer no se puede medir en soles",
+        "Sí, suman como ingreso aunque no sean plata que entra al bolsillo",
+        "Sí, pero restando, porque al final es tiempo metido en el bus"
       ],
       "correcta": 2,
-      "explicacion": "Se tacha la droguería y se toma la mejor de las que quedan: seguir de profe de la uni, con 12 000."
+      "explicacion": "Si el enunciado te pone cuánto vale algo, ya está valorizado y entra. Los beneficios no monetarios suman y las molestias restan: por eso en la empresa B también se cuentan las 40 horas a S/ 30 y el estrés a S/ 20 la hora."
     },
     {
       "id": "l2-q6",
       "nivel": "comprension",
-      "enunciado": "CASO 1B. La droguería deja 11 000 y su costo de oportunidad es 12 000.\n\n¿Cuál es el beneficio económico y qué recomienda?",
+      "enunciado": "«El Choche» abriría en la PCU, pero ahí ya está su archienemigo y eso le genera una desutilidad de 2 000.\n\n¿Qué hace con esos 2 000?",
       "opciones": [
-        "+1 000: hizo bien en abrir la droguería",
-        "0: le da lo mismo una u otra",
-        "23 000: es lo que gana en total",
-        "−1 000: le convenía seguir de profe de la uni"
+        "Los suma a esa alternativa, porque es un dato más del problema",
+        "Se los resta a esa alternativa: una desutilidad es un costo",
+        "Los ignora, porque no es un costo que pague de su bolsillo",
+        "Los resta a todas las alternativas por igual para comparar"
       ],
-      "correcta": 3,
-      "explicacion": "11 000 − 12 000 = −1 000. Gana plata contablemente, pero pierde 1 000 frente a su mejor alternativa: se sugiere cambiar."
+      "correcta": 1,
+      "explicacion": "Desutilidad = malestar = resta, y solo en la alternativa donde aparece. En el mismo problema las áreas verdes de la Universidad de las Ciencias son una utilidad de 5 000 y suman. Ojo también con el descuento del 10 % en el local."
     },
     {
       "id": "l2-q7",
       "nivel": "comprension",
-      "enunciado": "A Jhon Nieves le heredaron un taxi que podría alquilar por 2 000 al mes.\n\na) Quedarse en su empleo ganando 3 500\nb) Ponerse a taxear y ganar 5 000\n\nSi se queda en su empleo, ¿cuánto obtiene realmente?",
+      "enunciado": "Un astronauta viajará un año dormido y dice: «lo único que puedo hacer es dormir, así que mi costo de oportunidad es nulo».\n\n¿Tiene razón?",
       "opciones": [
-        "5 500: su sueldo más el alquiler del taxi",
-        "5 000",
-        "3 500",
-        "1 500: la diferencia entre las dos opciones"
+        "Sí, porque dormir no es una alternativa que valga nada",
+        "Sí, el costo de oportunidad es nulo cuando no hay opciones",
+        "No, su costo es el sueldo que le pagan por el viaje y nada más",
+        "No, renuncia a todo un año de su vida acá en la Tierra"
       ],
-      "correcta": 0,
-      "explicacion": "Quedarse en el empleo no le impide alquilar el taxi: las dos cosas suman 5 500. Por eso taxear (5 000) le deja un beneficio económico de −500, aunque parezca que 'da más platita'."
+      "correcta": 3,
+      "explicacion": "El costo de oportunidad casi nunca es nulo. No se mide por lo que puedes hacer DURANTE el viaje, sino por lo mejor que habrías hecho con ese año si no viajabas. Al preso del otro problema le pasa igual: descansar también es una alternativa."
     },
     {
       "id": "l2-q8",
       "nivel": "aplicacion",
-      "enunciado": "PROBLEMA 05 (2024-I). A Leonardo le ofrecen tres trabajos idénticos en funciones y esfuerzo:\n\nA: 5 000, sin gasto de transporte (queda al frente de su casa)\nB: 7 000, pero gasta 800 en gasolina, pierde 40 horas al mes que valoriza en 30 c/u y sufre un estrés de 20 por cada una de esas horas\nC: 5 500, con movilidad gratis de la empresa y 1 000 de satisfacción por leer en el trayecto\n\n¿Cuál es su elección racional?",
+      "enunciado": "JEFE 1/3 — Los pescadores ven los dos meses de veda como pura pérdida. El ministro les muestra una tabla de cuatro meses.\n\n¿Qué les dice?",
       "opciones": [
-        "La empresa B, porque paga el sueldo más alto",
-        "La empresa C, con un beneficio de 6 500",
-        "La empresa A, porque no gasta nada en transporte",
-        "Da lo mismo: los tres trabajos son iguales"
+        "Que miren el total de los cuatro meses y no solo la veda",
+        "Que durante los dos meses de veda no hay ningún costo",
+        "Que el ingreso por pescado ya compensa cualquier pérdida",
+        "Que el costo de oportunidad se mide siempre mes por mes"
       ],
-      "correcta": 1,
-      "explicacion": "A = 5 000. B = 7 000 − 800 − 1 200 (40 h × 30) − 800 (40 h × 20) = 4 200. C = 5 500 + 1 000 = 6 500. Gana C: el tiempo y el malestar también son costos."
+      "correcta": 0,
+      "explicacion": "Aceptar la veda da 0 + 0 + 35 + 35 = 70 de conchas; no aceptarla da 20 + 15 + 10 + 5 = 50. El pescado entra igual en los dos casos, así que no mueve la comparación. Mirando solo los dos primeros meses la veda parece un desastre; mirando los cuatro, conviene."
     },
     {
       "id": "l2-q9",
       "nivel": "aplicacion",
-      "enunciado": "PROBLEMA 05 (2024-I). Leonardo elige la empresa C (6 500). Las otras quedan en A = 5 000 y B = 4 200.\n\n¿Cuál es el costo de oportunidad de su elección?",
+      "enunciado": "JEFE 2/3 — Dos proyectos cuestan igual: el parque deja 100 mil en 1 mes y el de seguridad 10 millones en 2 años. El alcalde busca reelegirse en octubre.\n\n¿Qué pasa?",
       "opciones": [
-        "4 200 (la empresa B)",
-        "6 500 (la empresa C)",
-        "9 200 (A + B)",
-        "5 000 (la empresa A)"
+        "Que a los dos les conviene el proyecto de seguridad vecinal",
+        "Que al alcalde le conviene el parque y a la población el otro",
+        "Que a los dos les conviene la remodelación del parque municipal",
+        "Que da lo mismo cuál se elija, porque los dos cuestan igual"
       ],
-      "correcta": 3,
-      "explicacion": "5 000: la empresa A, la mejor de las dejadas de lado. Su beneficio económico es 6 500 − 5 000 = +1 500."
+      "correcta": 1,
+      "explicacion": "La respuesta depende de QUIÉN decide. El alcalde quiere algo visible antes de octubre, y el parque se ve en 1 mes. Para la población el de seguridad vale 100 veces más, aunque llegue en 2 años. Siempre pregúntate de quién es el costo de oportunidad."
     },
     {
       "id": "l2-q10",
       "nivel": "aplicacion",
-      "enunciado": "PROBLEMA 21 (2023-II). Anny deja de cocinar y empieza a comprar menú. El menú cuesta 20; cocinar cuesta 8 de insumos y le toma una hora que ella valora en 15. La comida sabe igual.\n\n¿Es económicamente racional su decisión?",
+      "enunciado": "JEFE 3/3 — Sacas el beneficio económico de la alternativa que alguien eligió y te sale NEGATIVO.\n\n¿Qué opinas?",
       "opciones": [
-        "No, porque 8 de insumos es menos que 20 del menú",
-        "No, porque el tiempo no es un costo real",
-        "Sí: cocinar le cuesta 23 en total y el menú solo 20",
-        "Da lo mismo: los dos cuestan 20"
+        "Que eligió bien: en estos problemas el negativo es lo normal",
+        "Que le da exactamente lo mismo cuál de las dos haya elegido",
+        "Que le falta restarle el costo de oportunidad",
+        "Que le convenía más la alternativa que dejó de lado"
       ],
-      "correcta": 2,
-      "explicacion": "Cocinar cuesta 8 + 15 = 23. Comprar el menú cuesta 20, así que ahorra 3. Ojo: si además disfrutara cocinando y ese disfrute valiera 5, cocinar bajaría a 18 y convendría cocinar."
+      "correcta": 3,
+      "explicacion": "Último paso de la recetita: opinar. Beneficio económico = beneficio contable de la elegida − costo de oportunidad. Positivo, economizó. Negativo, le convenía la otra. Cero, le da lo mismo."
     }
   ]
 }

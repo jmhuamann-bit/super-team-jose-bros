@@ -4828,6 +4828,78 @@ const CHALECO = [    // el chaleco: cree que ganar plata y decidir bien son lo m
 const P_CHALECO = { k: "#20240e", o: "#b4d62e", p: "#7a9418", s: "#3c4a20" };
 
 /* ---------------------------------------------------------------
+   LOS QUE LE FALTABAN AL PARQUE (14 × 12)
+   San Miguel tenía tres bichos para siete preguntas, así que tres
+   errores distintos compartían cara. Los colores no se eligieron a ojo:
+   este escenario es el más cargado de los cuatro juegos y `camuflaje_
+   parque.js barrer` recorre el círculo de tono para encontrar el aire
+   que queda, que resultó ser violeta, azul profundo, magenta y turquesa.
+   --------------------------------------------------------------- */
+const BOLETA = [    // el costo hundido, ya pagado (14 × 12)
+  "..kbbbbbbbbk..",
+  "..kbbbbbbbbk..",
+  "..kbllllllbk..",
+  "..kbbbbbbbbk..",
+  "..kbllllllbk..",
+  "..kbbbbbbbbk..",
+  "..kbllllbbbk..",
+  "..kbbbbbbbbk..",
+  "..kbbbbpppbk..",
+  "..kbbbbbbbbk..",
+  "..kbkbkbkbk...",
+  "...k.k.k.k....",
+];
+const P_BOLETA = { k: "#1b0b2e", b: "#8c25f4", l: "#c9a0ff", p: "#f2e9ff" };
+
+const CANDADO = [    // el local propio, que igual cuesta (14 × 12)
+  "...kaaaaaak...",
+  "..kaaaaaaaak..",
+  "..kaakkkkaak..",
+  "..kaakkkkaak..",
+  ".kbbbbbbbbbbk.",
+  ".kbbbbdbbbbbk.",
+  ".kbbbdddbbbbk.",
+  ".kbbdddddbbbk.",
+  ".kbbbdddbbbbk.",
+  ".kbbbbddbbbbk.",
+  ".kbbbbddbbbbk.",
+  ".kbbbbbbbbbbk.",
+];
+const P_CANDADO = { k: "#070f2e", b: "#2b4fd8", a: "#9fb4ff", d: "#0a1f6b" };
+
+const CRONOMETRO = [    // tu hora vale (14 × 12)
+  "....kkaakk....",
+  "...kaaaaaak...",
+  "...kkkakkk....",
+  "..kaaaaaaak...",
+  ".kabbbdbbbak..",
+  "kabbbbdbbbbak.",
+  "kabbbbdbbbbak.",
+  "aabbbbddddbaak",
+  "kabbbbbbbbbak.",
+  "kabbbbbbbbbak.",
+  ".kabbbbbbbak..",
+  "..kaaaaaaak...",
+];
+const P_CRONOMETRO = { k: "#2e0a28", b: "#d925c4", a: "#ffb8f2", d: "#4d0f42" };
+
+const ALMOHADA = [    // el costo de oportunidad nunca es nulo (14 × 12)
+  "..kkkkkkkkkk..",
+  ".kbbbbbbbbbbk.",
+  "kbbbbbbbbbbbbk",
+  "kbbvvvvvvvvbbk",
+  "kbbvvvvvvvvbbk",
+  "kbbbbbbbbbbbbk",
+  "kbbbbddddbbbbk",
+  "kbbbddddddbbbk",
+  "kbbbbbbbbbbbbk",
+  "kbbbbbbbbbbbbk",
+  ".kbbbbbbbbbbk.",
+  "..kkkkkkkkkk..",
+];
+const P_ALMOHADA = { k: "#042a28", b: "#17d1c0", d: "#07554f", v: "#5ce8d6" };
+
+/* ---------------------------------------------------------------
    REGISTRO Y COCINADO
    --------------------------------------------------------------- */
 const DEFINICIONES = {
@@ -4846,6 +4918,10 @@ const DEFINICIONES = {
   paloma:       [PALOMA, P_PALOMA],
   cometa:       [COMETA, P_COMETA],
   cono:         [CONO, P_CONO],
+  boleta:       [BOLETA, P_BOLETA],
+  candado:      [CANDADO, P_CANDADO],
+  cronometro:   [CRONOMETRO, P_CRONOMETRO],
+  almohada:     [ALMOHADA, P_ALMOHADA],
   combi:        [COMBI, P_COMBI],
   moneda_a:     [MONEDA_A, P_OBJ],
   moneda_b:     [MONEDA_B, P_OBJ],
