@@ -4835,7 +4835,7 @@ const P_CHALECO = { k: "#20240e", o: "#b4d62e", p: "#7a9418", s: "#3c4a20" };
    parque.js barrer` recorre el círculo de tono para encontrar el aire
    que queda, que resultó ser violeta, azul profundo, magenta y turquesa.
    --------------------------------------------------------------- */
-const BOLETA = [    // el costo hundido, ya pagado (14 × 12)
+const BOLETA = [    // lo ya pagado que no se devuelve (14 × 12)
   "..kbbbbbbbbk..",
   "..kbbbbbbbbk..",
   "..kbllllllbk..",

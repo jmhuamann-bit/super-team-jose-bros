@@ -166,7 +166,7 @@ const FICHAS = [
   { sprite: "submarino", nombre: "El Submarino que Suma los Empates", texto: "Cuando CR7 y Mbappé empatan en 999 útiles, suma los dos. El valor del costo de oportunidad es 999 y no se puede decir cuál es, pero es uno solo." },
   { sprite: "pulpo", nombre: "El Pulpo que Cree que lo Gratis No Cuesta", texto: "Jefe del Callao: jura que si no se gastó un sol no hay nada que descontar. Pero el costo económico es el costo contable MÁS el de oportunidad, y siempre hay costo de oportunidad." },
   { sprite: "paloma", nombre: "La Paloma que Cree que lo Regalado no Cuesta", texto: "La entrada de Lucía fue un regalo y ni siquiera se puede revender, pero ir igual cuesta: se pierde el otro concierto." },
-  { sprite: "boleta", nombre: "La Boleta que Pesa Aunque ya Esté Pagada", texto: "Costo hundido: lo que ya se pagó y no se devuelve es igual en todas las alternativas, así que no debe pesar en la decisión." },
+  { sprite: "boleta", nombre: "La Boleta que Pesa Aunque ya Esté Pagada", texto: "Si ya se pagó y no lo devuelven, ese gasto está igual en las dos alternativas, así que no debe pesar en la decisión." },
   { sprite: "candado", nombre: "El Candado que Cree que lo Propio Sale Gratis", texto: "El local es suyo y no paga alquiler, pero al ocuparlo deja de cobrar los S/ 5 000 que le daría alquilarlo." },
   { sprite: "cronometro", nombre: "El Cronómetro que Regala sus Horas", texto: "Tu hora vale. Cocinar no cuesta solo los insumos: cuesta los insumos más la hora que te toma." },
   { sprite: "cometa", nombre: "La Cometa que Solo Cuenta lo que es Plata", texto: "Si el enunciado te dice cuánto vale la tranquilidad de leer en el bus, ya está valorizada y suma como ingreso." },

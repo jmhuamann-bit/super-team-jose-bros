@@ -12,20 +12,20 @@
         "No, pero solo cuenta el transporte que igual tendría que pagar"
       ],
       "correcta": 2,
-      "explicacion": "Que la entrada sea un regalo no borra lo que dejas de lado. El costo de oportunidad es la mejor alternativa sacrificada: ir a Nicky Jam. Vale lo que Lucía está dispuesta a pagar menos lo que le costaría (500 − 300 − 100 = 100)."
+      "explicacion": "Que la entrada sea un regalo no borra lo que dejas de lado. El costo de oportunidad de ir a Katy Perry es la mejor alternativa que sacrifica a esa misma hora: el concierto de Nicky Jam."
     },
     {
       "id": "l2-q2",
       "nivel": "comprension",
-      "enunciado": "Los papás de Luis ya pagaron el año de la UP y la universidad no devuelve el dinero.\n\n¿Ese pago entra en su decisión de quedarse o irse?",
+      "enunciado": "Los papás de Luis ya pagaron el año y la UP no devuelve el dinero. Él dice que entonces seguir estudiando no le cuesta nada.\n\n¿Qué le falta ver?",
       "opciones": [
-        "No, es plata que ya no vuelve haga lo que haga: costo hundido",
-        "Sí, es el costo de estudiar, así que entra completo en la cuenta",
-        "Sí, pero solo la parte del año que todavía no ha cursado",
-        "No, porque lo que pagan los padres nunca entra en la cuenta"
+        "Que ese pago es igual si se queda o si se va, así que no decide nada",
+        "Que el pago sí es un costo y hay que cargárselo a seguir estudiando",
+        "Que el pago habría que repartirlo entre los meses que todavía le faltan",
+        "Que el dinero que ponen los padres no entra en esta clase de cuentas"
       ],
       "correcta": 0,
-      "explicacion": "Es un COSTO HUNDIDO: ya se pagó y no se recupera, así que es igual en las dos alternativas y no debe pesar en la decisión. Ojo que Luis se equivoca dos veces: también dice que 301 y 300 lo dejan indiferente, cuando 301 es mayor."
+      "explicacion": "Como la UP no devuelve, ese dinero ya salió tanto si se queda como si se dedica a espiar: está igual en las dos alternativas, así que no inclina la decisión para ningún lado. Lo que sí la inclina es comparar cuánto le deja una hora de cada actividad."
     },
     {
       "id": "l2-q3",
@@ -51,7 +51,7 @@
         "Sí, pero únicamente si dejara de valorar su hora en 15 soles"
       ],
       "correcta": 0,
-      "explicacion": "Tu hora vale. Cocinar cuesta 8 de insumos + 15 de la hora = 23, contra 20 del menú: comprar es lo racional. Y si además disfrutara cocinando por 5, el costo baja a 18 y la decisión se da vuelta."
+      "explicacion": "Tu hora vale. Cocinar cuesta 8 de insumos + 15 de la hora = 23, contra 20 del menú: comprar es lo racional. Y si además disfrutara cocinando y ese gusto valiera 5, cocinar le costaría 8 + 15 − 5 = 18, menos que el menú, y la decisión se daría vuelta."
     },
     {
       "id": "l2-q5",
@@ -64,7 +64,7 @@
         "Sí, pero restando, porque al final es tiempo metido en el bus"
       ],
       "correcta": 2,
-      "explicacion": "Si el enunciado te pone cuánto vale algo, ya está valorizado y entra. Los beneficios no monetarios suman y las molestias restan: por eso en la empresa B también se cuentan las 40 horas a S/ 30 y el estrés a S/ 20 la hora."
+      "explicacion": "Si el enunciado te pone cuánto vale algo, ya está valorizado y entra. Los beneficios que no son plata suman igual, y las molestias (el tiempo perdido, el estrés) restan igual."
     },
     {
       "id": "l2-q6",
@@ -77,7 +77,7 @@
         "Los resta a todas las alternativas por igual para comparar"
       ],
       "correcta": 1,
-      "explicacion": "Desutilidad = malestar = resta, y solo en la alternativa donde aparece. En el mismo problema las áreas verdes de la Universidad de las Ciencias son una utilidad de 5 000 y suman. Ojo también con el descuento del 10 % en el local."
+      "explicacion": "Desutilidad = malestar = resta, y solo en la alternativa donde aparece. Al revés, una utilidad (que el local tenga áreas verdes, por ejemplo) suma, y también solo donde aparece."
     },
     {
       "id": "l2-q7",
@@ -95,15 +95,15 @@
     {
       "id": "l2-q8",
       "nivel": "aplicacion",
-      "enunciado": "JEFE 1/3 — Los pescadores ven los dos meses de veda como pura pérdida. El ministro les muestra una tabla de cuatro meses.\n\n¿Qué les dice?",
+      "enunciado": "JEFE 1/3 — El Gremio ve los dos meses de veda como pura pérdida. El ministro les pasa el ingreso por conchas negras, mes a mes:\n\n• Aceptando la veda: 0 · 0 · 35 · 35\n• Sin aceptarla: 20 · 15 · 10 · 5\n\nEl pescado deja 15 al mes en los dos casos. ¿Les conviene aceptar?",
       "opciones": [
-        "Que miren el total de los cuatro meses y no solo la veda",
-        "Que durante los dos meses de veda no hay ningún costo",
-        "Que el ingreso por pescado ya compensa cualquier pérdida",
-        "Que el costo de oportunidad se mide siempre mes por mes"
+        "Sí: en los cuatro meses juntos deja 70 contra 50",
+        "No: los dos primeros meses no les entra nada",
+        "No: sin las conchas negras el pescado no les alcanza",
+        "Da igual: el pescado les deja 15 al mes de todos modos"
       ],
       "correcta": 0,
-      "explicacion": "Aceptar la veda da 0 + 0 + 35 + 35 = 70 de conchas; no aceptarla da 20 + 15 + 10 + 5 = 50. El pescado entra igual en los dos casos, así que no mueve la comparación. Mirando solo los dos primeros meses la veda parece un desastre; mirando los cuatro, conviene."
+      "explicacion": "Aceptar deja 0 + 0 + 35 + 35 = 70; no aceptar deja 20 + 15 + 10 + 5 = 50. El pescado suma 15 al mes en las dos filas, así que se cancela y no mueve la comparación. Mirando solo los dos meses de veda parece un desastre; mirando los cuatro, conviene."
     },
     {
       "id": "l2-q9",
