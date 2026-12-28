@@ -33,15 +33,15 @@
     {
       "id": "l3-q3",
       "nivel": "reconocimiento",
-      "enunciado": "LEY DE LA OFERTA.\n\n¿Qué relación tienen el precio (P) y la cantidad ofertada (Qs)?",
+      "enunciado": "LEY DE LA OFERTA. Si el precio sube, ¿qué pasa, ceteris paribus?",
       "opciones": [
-        "Inversa: si sube el precio, baja la cantidad ofertada",
-        "Directa: si sube el precio, sube la cantidad ofertada",
-        "Ninguna: la cantidad ofertada no depende del precio",
-        "Directa solo si el bien es de lujo"
+        "Sube la OFERTA entera: la curva se corre",
+        "Sube la CANTIDAD ofertada, sobre la misma curva",
+        "Baja la cantidad ofertada, igual que en la demanda",
+        "No pasa nada: la oferta no mira el precio"
       ],
       "correcta": 1,
-      "explicacion": "Relación DIRECTA: a mayor precio, más quieren vender los productores. Y acá hay otra cachetada: lo que aumenta es la CANTIDAD ofertada, no la oferta."
+      "explicacion": "Relación DIRECTA: a mayor precio, más quieren vender los productores. Y acá está la segunda cachetada del apunte: lo que sube es la CANTIDAD ofertada. La oferta es la curva, y para moverla tiene que cambiar otra cosa."
     },
     {
       "id": "l3-q4",
