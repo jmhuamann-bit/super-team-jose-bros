@@ -4902,6 +4902,70 @@ const P_ALMOHADA = { k: "#042a28", b: "#17d1c0", d: "#07554f", v: "#5ce8d6" };
 /* ---------------------------------------------------------------
    REGISTRO Y COCINADO
    --------------------------------------------------------------- */
+
+const P_CACHETADA = { k: "#2e0a28", b: "#d925c4", a: "#ffb8f2", d: "#4d0f42" };
+const CACHETADA = [    // lo que baja es la cantidad, no la demanda (14 × 12)
+  "....kkbbkk....",
+  "...kbbbbbbkk..",
+  "...kbbbbbbbbk.",
+  "...kbbbbbbbbk.",
+  "..kbbbbbbbbbk.",
+  ".kkbbbbbbbbbk.",
+  "kbbbbaaaabbk..",
+  "kbbbbaaaabbk..",
+  "kbbbbbbbbbbk..",
+  ".kkbbddddbbk..",
+  "..kbbbbbbbbk..",
+  "...kkkkkkkk...",
+];
+
+const P_RAMPA = { k: "#042a28", b: "#17d1c0", a: "#5ce8d6", d: "#07554f" };
+const RAMPA = [    // la oferta sube: pendiente positiva (14 × 12)
+  "..........kbbb",
+  ".........kaaab",
+  "........kbaaab",
+  ".......kkbbbbb",
+  "......kbbbbbbb",
+  ".....kkbbbbbbb",
+  "....kbbbbbbbbb",
+  "...kkbbbbbbbbb",
+  "..kbbbbbbbbbbb",
+  ".kkbbbbbbbbbbb",
+  "kddddddddddddd",
+  "kddddddddddddd",
+];
+
+const P_ESPEJO = { k: "#070f2e", b: "#2b4fd8", a: "#6f8aff", d: "#0a1f6b" };
+const ESPEJO = [    // la inversa y la normal son la misma recta (14 × 12)
+  "kbbbbbbbbbbbbk",
+  "kbbbbbbbbbbbbk",
+  "kbbddddddddbbk",
+  "kbbdaadddddbbk",
+  "kbbdaadddddbbk",
+  "bbbdaaaadddbbb",
+  "bbbdaaaadddbbb",
+  "kbbdaaaadddbbk",
+  "kbbdaaaadddbbk",
+  "kbbddddddddbbk",
+  "kbbbbbbbbbbbbk",
+  "kbbbbbbbbbbbbk",
+];
+
+const P_QUEBRADO = { k: "#1b0b2e", b: "#8c25f4", a: "#c9a0ff", d: "#4a0e8f" };
+const QUEBRADO = [    // lo despejado arriba, lo pegado abajo (14 × 12)
+  "...kkkkkkkk...",
+  "..kbbbbbbbbk..",
+  "..kbbkkkkbbk..",
+  "..kbbkkkkbbk..",
+  ".kkbbbbbbbbkk.",
+  "kaaaaaaaaaaaak",
+  "kaaaaaaaaaaaak",
+  ".kkddddddddkk.",
+  "..kddkkkkddk..",
+  "..kddkkkkddk..",
+  "..kddddddddk..",
+  "...kkkkkkkk...",
+];
 const DEFINICIONES = {
   jose_quieto:  [JOSE_QUIETO, P_JOSE],
   jose_paso_a:  [JOSE_PASO_A, P_JOSE],
@@ -4918,6 +4982,10 @@ const DEFINICIONES = {
   paloma:       [PALOMA, P_PALOMA],
   cometa:       [COMETA, P_COMETA],
   cono:         [CONO, P_CONO],
+  cachetada:    [CACHETADA, P_CACHETADA],
+  rampa:        [RAMPA, P_RAMPA],
+  espejo:       [ESPEJO, P_ESPEJO],
+  quebrado:     [QUEBRADO, P_QUEBRADO],
   boleta:       [BOLETA, P_BOLETA],
   candado:      [CANDADO, P_CANDADO],
   cronometro:   [CRONOMETRO, P_CRONOMETRO],

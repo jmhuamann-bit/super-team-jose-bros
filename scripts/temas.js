@@ -198,10 +198,19 @@ export const TEMAS = {
     cielo: [[0, "#5fb2e8"], [0.55, "#9ad6f2"], [0.85, "#ffe9c2"], [1, "#f7d9a0"]],
     suelo: { cara: "#c9a877", borde: "#e8cfa0", tierra: "#8f7448", plataforma: "#b8543f", plataformaBorde: "#e08f74" },
     acento: "#ff9f45",
-    bichos: ["cuy", "farol", "paloma"],
-    nombresBichos: ["Cuy Regateador", "Farol Apagado", "Paloma de la Plaza"],
+    bichos: ["paloma", "cachetada", "cuy", "rampa", "espejo", "quebrado", "farol"],
+    nombresBichos: [
+      "La Paloma que Vuela al Revés de la Demanda",
+      "La Cachetada de Decir Demanda por Cantidad",
+      "El Cuy Regateador que Vende Más si le Pagan Más",
+      "La Rampa que Sube porque la Oferta Sube",
+      "El Espejo donde la Inversa se Ve Normal",
+      "El Quebrado que no Sabe qué Va Arriba",
+      "El Farol que Lee Mal la Pendiente",
+    ],
+    andares: ["vuela", "salta", "patrulla", "guardia", "guardia", "veloz", "patrulla"],
     jefe: "torito",
-    nombreJefe: "El Torito de Pucará",
+    nombreJefe: "El Torito del Equilibrio",
 
     fondo(ctx, cam, t) {
       // sol de mediodía bien alto
