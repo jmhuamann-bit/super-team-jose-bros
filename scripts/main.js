@@ -90,16 +90,32 @@ function terminarNivel(r) {
   Almacen.acumular(r.xp, r.monedas);
 
   const precision = r.intentos ? Math.round((r.aciertos / r.intentos) * 100) : 100;
+  const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.round(s) % 60).padStart(2, "0")}`;
+  /* cuánto tardó en decidirse, en promedio, y la palmada que le toca */
+  const resp = r.respuestas || [];
+  const medio = resp.length ? resp.reduce((a, b) => a + b, 0) / resp.length : 0;
+  const palmada =
+    medio <= 8 ? "¡Volando! Casi no lo pensaste ⚡"
+    : medio <= 15 ? "¡Buen ritmo! Lo tenías fresco 👏"
+    : medio <= 30 ? "¡Bien pensado! Te tomaste tu tiempo y acertaste 💭"
+    : "¡Lo sacaste! Sin apuro, que es lo que vale 💪";
+  const cronica = resp.length
+    ? `<p class="cronica"><b>${palmada}</b><br>
+         Respondiste ${resp.length} ${resp.length === 1 ? "pregunta" : "preguntas"} en
+         ${mmss(r.tiempoPensando || 0)}, un promedio de ${Math.round(medio)} s cada una.</p>`
+    : "";
   document.getElementById("p-fin").innerHTML = `
     <div class="resumen">
       <p class="eyebrow">${nivelActual.clase} · ${nivelActual.distrito}</p>
       <h2>¡Distrito liberado!</h2>
       <div class="marcador">
-        <div>Tiempo<span>${Math.floor(r.tiempo / 60)}:${String(r.tiempo % 60).padStart(2, "0")}</span></div>
+        <div>Pista<span>${mmss(r.tiempo)}</span></div>
+        <div>Tiempo real<span>${mmss(r.tiempoReal ?? r.tiempo)}</span></div>
         <div>XP<span>${r.xp}</span></div>
         <div>Monedas<span>${r.monedas}</span></div>
         <div>Precisión<span>${precision}%</span></div>
       </div>
+      ${cronica}
       <div class="repaso">
         <p><b>Lo que acabas de practicar:</b></p>
         ${nivelActual.repaso.map((t) => `<p>• ${t}</p>`).join("")}

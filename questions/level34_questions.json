@@ -36,7 +36,7 @@
       "enunciado": "En Confesiones UP, Mateo lee: «en el corto plazo, la relación entre el PMeK y el CFMe es DIRECTA».\n\n¿Está bien lo que leyó?",
       "opciones": [
         "Está bien: los dos miran al capital, así que se mueven en el mismo sentido",
-        "Está mal: el fijo es rK, repartido da rK/Q = r/PMeK, o sea relación INVERSA",
+        "Está mal: el fijo es rK, repartido da rK/Q = r/PMeK, o sea relación inversa",
         "Está bien, porque al producir más suben tanto el producto medio como el costo fijo medio",
         "No se puede saber: el PMeK no tiene relación con ninguna curva de costos"
       ],
@@ -63,7 +63,7 @@
       "opciones": [
         "Omar acierta y Patricia se equivoca: la pendiente creciente es lo que empuja el costo",
         "Los dos aciertan: es la misma idea dicha con otras palabras",
-        "Los dos se equivocan: como CMg = w/PMgL, si la pendiente sube el costo BAJA",
+        "Los dos se equivocan: como CMg = w/PMgL, si la pendiente sube el costo baja",
         "Los dos se equivocan, pero porque la pendiente de la función de producción es el PMeL"
       ],
       "correcta": 2,
@@ -75,7 +75,7 @@
       "enunciado": "Una amiga explica la forma de la curva de costo medio así: «al producir más, primero los costos TOTALES bajan, y llega un punto en que deben subir». Y lo justifica con las aceitunas: las de abajo se recogen más barato que las de arriba.\n\n¿Está en lo cierto?",
       "opciones": [
         "Sí en todo: es el ejemplo clásico y describe bien la curva",
-        "Se equivoca en lo primero: el costo TOTAL no baja nunca; el que baja es el MEDIO",
+        "Se equivoca en lo primero: el costo total no baja nunca; el que baja es el medio",
         "Se equivoca en el ejemplo: las aceitunas de arriba también cuestan lo mismo de recoger",
         "Se equivoca en las dos: ni los totales ni los medios bajan nunca al producir más unidades"
       ],
@@ -103,7 +103,7 @@
         "Blanca acierta y los otros dos no: el CVMe sube justo cuando el marginal le gana al medio",
         "Francisco acierta: con rendimientos decrecientes el CVMe no puede hacer otra cosa que subir",
         "Fernanda acierta: con CVMe = w/PMeL el marginal no entra",
-        "Los tres fallan: el CVMe sube cuando el PMg queda MENOR al PMe, así que sí importa"
+        "Los tres fallan: el CVMe sube cuando el PMg queda menor al PMe, así que sí importa"
       ],
       "correcta": 3,
       "explicacion": "Francisco se apura: al principio el CVMe BAJA, y recién sube pasado el mínimo. Blanca lo tiene al revés: mientras el marginal le gana al medio, el medio todavía sube y el CVMe baja. Y Fernanda confunde la fórmula con la causa: es cierto que CVMe = w/PMeL, pero lo que hace subir o bajar al PMeL es justamente si el PMgL está por encima o por debajo de él."

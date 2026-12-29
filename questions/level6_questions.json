@@ -11,7 +11,7 @@
       "opciones": [
         "Siempre se desplaza, da igual qué cambie",
         "Se desplaza solo si cambia el precio del bien",
-        "Si cambia el PRECIO del bien te mueves sobre la misma curva; si cambia OTRA cosa, la curva se desplaza",
+        "Si cambia el precio del bien te mueves sobre la misma curva; si cambia otra cosa, la curva se desplaza",
         "Nunca se desplaza: solo cambia la pendiente"
       ],
       "correcta": 2,
@@ -22,7 +22,7 @@
       "nivel": "reconocimiento",
       "enunciado": "VOCABULARIO.\n\n¿Hacia qué lado se corre la curva en una EXPANSIÓN y en una CONTRACCIÓN?",
       "opciones": [
-        "Expansión a la DERECHA, contracción a la IZQUIERDA",
+        "Expansión a la derecha, contracción a la izquierda",
         "Expansión a la izquierda, contracción a la derecha",
         "Expansión hacia arriba, contracción hacia abajo",
         "Las dos hacia la derecha, solo cambia la pendiente"
@@ -38,7 +38,7 @@
         "El número de demandantes",
         "Los gustos y preferencias",
         "El ingreso del consumidor",
-        "La TECNOLOGÍA de producción"
+        "La tecnología de producción"
       ],
       "correcta": 3,
       "explicacion": "Los cinco de la demanda son: número de demandantes, gustos y preferencias, expectativas, precio de bienes relacionados e ingreso del consumidor. La tecnología es un factor de la OFERTA: entra por el lado de «¿es rentable producir?»."
@@ -49,7 +49,7 @@
       "enunciado": "El precio del POLLO se dispara y el kilo llega a 100 soles. El precio del pescado se mantiene igual.\n\n¿Qué pasa en el mercado del PESCADO?",
       "opciones": [
         "Se contrae su demanda, porque todo sube junto",
-        "Se EXPANDE su demanda: el pollo es un sustituto y la gente se pasa al pescado",
+        "Se expande su demanda: el pollo es un sustituto y la gente se pasa al pescado",
         "No pasa nada, son bienes no relacionados",
         "Se expande su oferta, porque los pescadores ganan más"
       ],
@@ -64,7 +64,7 @@
         "Se expande su demanda, porque la gente se consuela comiendo",
         "No pasa nada",
         "Se expande su oferta",
-        "Se CONTRAE su demanda: la entrada y la canchita son complementarios"
+        "Se contrae su demanda: la entrada y la canchita son complementarios"
       ],
       "correcta": 3,
       "explicacion": "Los complementarios se consumen juntos: si la entrada se vuelve carísima, va menos gente al cine y, de paso, se compra menos canchita. Cuando sube el precio del complementario, la demanda del bien se CONTRAE."
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "Tus ingresos acaban de reducirse.\n\n¿Qué pasa con la demanda de un bien INFERIOR (de los baratitos)?",
       "opciones": [
-        "Se EXPANDE: con menos plata compras más de lo barato",
+        "Se expande: con menos plata compras más de lo barato",
         "Se contrae, igual que la de todos los bienes",
         "No cambia: el ingreso no afecta a los bienes inferiores",
         "Se contrae su oferta"
@@ -89,7 +89,7 @@
       "opciones": [
         "Solo se expande la demanda; la oferta no se entera",
         "Se contraen las dos curvas",
-        "La demanda se EXPANDE (conviene comprar ya) y la oferta se CONTRAE (conviene vender después)",
+        "La demanda se expande (conviene comprar ya) y la oferta se contrae (conviene vender después)",
         "No pasa nada hasta que el precio suba de verdad"
       ],
       "correcta": 2,
@@ -101,7 +101,7 @@
       "enunciado": "JEFE 1/3 — PANETÓN BELLS (bien INFERIOR).\n\nPor la pandemia mucha gente perdió el empleo y sus ingresos cayeron. Además, Bells acaba de mejorar su tecnología.\n\n¿Qué se puede afirmar del mercado?",
       "opciones": [
         "El precio sube con certeza y la cantidad es incierta",
-        "En todos los casos la CANTIDAD aumenta, pero no hay certeza sobre el PRECIO",
+        "En todos los casos la cantidad aumenta, pero no hay certeza sobre el precio",
         "En todos los casos la cantidad disminuye",
         "Las dos curvas se contraen"
       ],
@@ -116,7 +116,7 @@
         "Sí: hay más unidades, así que el pasaje sube",
         "Sí, porque las dos medidas empujan el precio hacia arriba",
         "No se puede saber nada del precio",
-        "NO: la demanda se contrae y la oferta se expande, así que el precio BAJA con certeza; lo incierto es la cantidad"
+        "No: la demanda se contrae y la oferta se expande, así que el precio baja con certeza; lo incierto es la cantidad"
       ],
       "correcta": 3,
       "explicacion": "Menos universitarios significa menos demandantes, o sea CONTRACCIÓN de la demanda. El financiamiento trae más unidades, o sea EXPANSIÓN de la oferta. Una curva va a la izquierda y la otra a la derecha: las dos empujan el precio hacia ABAJO, así que el asesor se equivoca. Lo que queda incierto es la cantidad."

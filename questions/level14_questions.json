@@ -9,7 +9,7 @@
       "nivel": "reconocimiento",
       "enunciado": "¿Qué mide la elasticidad CRUZADA?",
       "opciones": [
-        "La sensibilidad de la Qd del bien X ante cambios en el precio de OTRO bien, el Y",
+        "La sensibilidad de la Qd del bien X ante cambios en el precio de otro bien, el Y",
         "La sensibilidad de la Qd de X ante cambios en su propio precio",
         "La sensibilidad de la Qd ante cambios en el ingreso",
         "La sensibilidad de la oferta ante el precio de otro bien"
@@ -25,7 +25,7 @@
         "Positivo complementarios · negativo sustitutos",
         "Todos los positivos son no relacionados",
         "El cero no existe, siempre hay alguna relación",
-        "Exy > 0 SUSTITUTOS · Exy < 0 COMPLEMENTARIOS · Exy = 0 NO RELACIONADOS"
+        "Exy > 0 sustitutos · Exy < 0 complementarios · Exy = 0 no relacionados"
       ],
       "correcta": 3,
       "explicacion": "Los sustitutos se mueven en la misma dirección: sube el precio del otro y te pasas al tuyo. Los complementarios van al revés, porque se compran juntos y lo que encarece a uno hunde al otro."
@@ -49,7 +49,7 @@
       "enunciado": "El precio del café Kirma sube 100 % y la cantidad demandada de café Altomayo sube 200 %.\n\n¿Cuál es la elasticidad cruzada y qué relación hay?",
       "opciones": [
         "Exy = 0,5, complementarios",
-        "Exy = 2, SUSTITUTOS",
+        "Exy = 2, sustitutos",
         "Exy = −2, complementarios",
         "Exy = 200, sustitutos"
       ],
@@ -64,7 +64,7 @@
         "Exy = 1,6, sustitutos",
         "Exy = −0,625, complementarios",
         "Exy = 0, no relacionados",
-        "Exy = −1,6, COMPLEMENTARIOS"
+        "Exy = −1,6, complementarios"
       ],
       "correcta": 3,
       "explicacion": "Exy = −80 / 50 = −1,6. Negativa, así que son complementarios, y tiene todo el sentido: si menos gente entra al cine, menos canchita se vende. Nadie compra canchita del cine sin ir al cine."
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "El precio de las zapatillas sube 30 % y la cantidad demandada de alfalfa se mantiene intacta.\n\n¿Qué concluyes?",
       "opciones": [
-        "Exy = 0: son bienes NO RELACIONADOS",
+        "Exy = 0: son bienes no relacionados",
         "Exy = 0, así que faltan datos para decidir",
         "Exy = 30, son sustitutos",
         "No se puede calcular si la cantidad no cambia"
@@ -113,7 +113,7 @@
       "nivel": "aplicacion",
       "enunciado": "JEFE 2/3. La cantidad de turrón pasó de 30 a 50 mientras el pastel subía de 15 a 25. El examen pide MÉTODO DEL PUNTO MEDIO.\n\n¿Cuál es la elasticidad cruzada y qué son los dos bienes?",
       "opciones": [
-        "Exy = 1: son SUSTITUTOS",
+        "Exy = 1: son sustitutos",
         "Exy = −1: son complementarios",
         "Exy = 0,67: son sustitutos",
         "Exy = 1,33: son sustitutos"

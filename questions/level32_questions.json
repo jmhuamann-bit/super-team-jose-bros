@@ -10,7 +10,7 @@
       "enunciado": "La taquería paga 100 al mes por el local, produzca lo que produzca.\n\n¿Depende el costo fijo de cuánto se produce, y cómo se dibuja?",
       "opciones": [
         "Sí depende, pero poquito: sube despacio porque el local se desgasta con el uso",
-        "No depende: es el mismo número para cualquier Q, así que es una recta HORIZONTAL",
+        "No depende: es el mismo número para cualquier Q, así que es una recta horizontal",
         "No depende, y por eso ni se dibuja: en el corto plazo el costo fijo no entra al gráfico",
         "Depende al revés: cuanto más se produce, menos costo fijo hay que pagar cada mes"
       ],
@@ -63,7 +63,7 @@
       "opciones": [
         "Ninguna: el PMgL vive en la teoría del productor y el CMg en la de costos, por separado",
         "Son la misma curva con otro nombre: el CMg es el PMgL dibujado con el eje al revés",
-        "Son INVERSOS: CMg = w/PMgL, así que si el trabajador rinde más, el costo marginal baja",
+        "Son inversos: CMg = w/PMgL, así que si el trabajador rinde más, el costo marginal baja",
         "Son directos: cuando el PMgL sube, el CMg sube también, porque hay que pagar más jornales"
       ],
       "correcta": 2,
@@ -75,7 +75,7 @@
       "enunciado": "En el gráfico típico aparecen juntas la curva del CMg, la del CVMe y la del CMe, las tres con forma de U.\n\n¿Por dónde pasa el costo marginal?",
       "opciones": [
         "Por debajo de las otras dos todo el tiempo, sin llegar a cruzarlas en ningún punto",
-        "Las corta a las dos justo en sus puntos MÍNIMOS, primero al CVMe y después al CMe",
+        "Las corta a las dos justo en sus puntos mínimos, primero al CVMe y después al CMe",
         "Las corta a las dos en sus máximos, que es donde la producción ya no da para más",
         "Las corta donde las dos se juntan, porque el CVMe y el CMe terminan pegándose al final"
       ],

@@ -22,9 +22,9 @@
       "nivel": "comprension",
       "enunciado": "¡CACHETADA! «Cuando el precio aumenta, entonces la DEMANDA disminuye».\n\n¿Cómo se dice bien?",
       "opciones": [
-        "Cuando el precio aumenta, es la DEMANDA entera la que se achica",
+        "Cuando el precio aumenta, es la demanda entera la que se achica",
         "Cuando el precio aumenta, la oferta disminuye",
-        "Cuando el precio aumenta, disminuye la CANTIDAD demandada",
+        "Cuando el precio aumenta, disminuye la cantidad demandada",
         "Está bien dicho: demanda y cantidad son lo mismo"
       ],
       "correcta": 2,
@@ -35,8 +35,8 @@
       "nivel": "reconocimiento",
       "enunciado": "LEY DE LA OFERTA. Si el precio sube, ¿qué pasa, ceteris paribus?",
       "opciones": [
-        "Sube la OFERTA entera: la curva se corre",
-        "Sube la CANTIDAD ofertada, sobre la misma curva",
+        "Sube la oferta entera: la curva se corre",
+        "Sube la cantidad ofertada, sobre la misma curva",
         "Baja la cantidad ofertada, igual que en la demanda",
         "No pasa nada: la oferta no mira el precio"
       ],

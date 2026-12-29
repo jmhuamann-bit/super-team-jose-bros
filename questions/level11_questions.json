@@ -9,7 +9,7 @@
       "nivel": "reconocimiento",
       "enunciado": "EL ERROR DE CLASE. Muchos calculan la elasticidad precio y entregan la pendiente de la demanda.\n\n¿Son lo mismo?",
       "opciones": [
-        "NO. La pendiente es la misma en toda la recta; la elasticidad cambia en cada punto",
+        "No. La pendiente es la misma en toda la recta; la elasticidad cambia en cada punto",
         "Sí, la elasticidad es exactamente la pendiente",
         "Sí, pero cambiada de signo",
         "Son lo mismo solo si la demanda es inversa"
@@ -25,7 +25,7 @@
         "Positivo, porque es una razón entre porcentajes",
         "Depende del tramo de la demanda",
         "Positivo si el bien es de lujo y negativo si es de primera necesidad",
-        "SIEMPRE negativo, porque por la ley de la demanda el precio y la cantidad se mueven al revés"
+        "Siempre negativo, porque por la ley de la demanda el precio y la cantidad se mueven al revés"
       ],
       "correcta": 3,
       "explicacion": "Si el precio sube la cantidad demandada baja, así que arriba y abajo de la fracción siempre llevan signos contrarios y el resultado sale negativo. Por eso muchos exámenes te dan el dato «en valor absoluto»: para no marearte con el signo. Pero si te piden la elasticidad a secas, va con su menos adelante."
@@ -37,7 +37,7 @@
       "opciones": [
         "La primera, porque siempre hay variaciones porcentuales escondidas",
         "La segunda, tomando el equilibrio como los dos puntos",
-        "La TERCERA: Ep = (pendiente de la NORMAL) × (P/Q), con la q ya despejada",
+        "La tercera: Ep = (pendiente de la normal) × (P/Q), con la q ya despejada",
         "La tercera, pero con la pendiente de la ecuación inversa tal como te la dieron"
       ],
       "correcta": 2,
@@ -64,7 +64,7 @@
         "Sí, por eso se llama elasticidad de la demanda y no de un punto",
         "Sí, salvo que la demanda sea vertical",
         "Solo cambia si cambia la pendiente",
-        "NO: la elasticidad cambia en cada punto, porque depende de la razón P/Q y esa razón se mueve"
+        "No: la elasticidad cambia en cada punto, porque depende de la razón P/Q y esa razón se mueve"
       ],
       "correcta": 3,
       "explicacion": "Tómalo con la demanda Q = 12,5 − 0,5P. La pendiente es −0,5 siempre, pero en P = 2 la elasticidad es −0,09 (bien inelástica) y en P = 20 es −4 (bien elástica). Arriba de la recta el precio es alto y la cantidad chica, así que P/Q se dispara. Eso es lo que hay detrás de la frase «los consumidores cambian de comportamiento a medida que les suben o bajan el precio»."
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "APLICACIÓN A LA VIDA REAL. Don Fortunato vende naranjas con |Ep| = 0,25 y kiwis con |Ep| = 2,5, y quiere aumentar su ingreso por ventas.\n\n¿Qué le aconsejas para cada fruta?",
       "opciones": [
-        "SUBIR el precio de la naranja (inelástica) y BAJAR el del kiwi (elástico)",
+        "Subir el precio de la naranja (inelástica) y bajar el del kiwi (elástico)",
         "Bajar el precio de la naranja y subir el del kiwi",
         "Subir el precio de las dos, siempre conviene",
         "Bajar el precio de las dos, así vende más"
@@ -129,7 +129,7 @@
         "Los dos gastaron más, porque el precio subió para todos",
         "Los dos gastaron menos, porque los dos comieron menos",
         "El gasto no cambió en ninguno de los dos grupos",
-        "Los de último año (Ep = −0,5, inelástico) gastaron MÁS; los de primer año (Ep = −1,5, elástico) gastaron MENOS"
+        "Los de último año (Ep = −0,5, inelástico) gastaron más; los de primer año (Ep = −1,5, elástico) gastaron menos"
       ],
       "correcta": 3,
       "explicacion": "Último año: −10/20 = −0,5, inelástico, así que dejaron de comprar tan poco que igual terminaron pagando más. Primer año: −30/20 = −1,5, elástico, recortaron tanto que su gasto total bajó. La razón detrás es de sustitución: un alumno de primer año recién llega, no tiene horario armado y le es fácil traer lonchera o comer fuera; el de último año ya tiene su rutina pegada al campus."

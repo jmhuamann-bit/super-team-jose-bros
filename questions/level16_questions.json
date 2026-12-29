@@ -10,7 +10,7 @@
       "enunciado": "Un candidato promete: «con el fin de apoyar al pueblo, impondremos más IMPUESTO solo a las EMPRESAS, así el pueblo no pagará nada».\n\n¿Tiene razón?",
       "opciones": [
         "Sí: si el impuesto se le cobra a la empresa, el consumidor no paga nada",
-        "No: una cosa es la IMPOSICIÓN (a quién se le pone) y otra la INCIDENCIA (quién termina pagándolo)",
+        "No: una cosa es la imposición (a quién se le pone) y otra la incidencia (quién termina pagándolo)",
         "No, porque en realidad los impuestos siempre los paga entero el consumidor",
         "Depende de si el impuesto es un monto fijo o un porcentaje"
       ],
@@ -24,7 +24,7 @@
       "opciones": [
         "De a quién se lo grave el gobierno",
         "Se reparte siempre mitad y mitad",
-        "Del MÁS INELÁSTICO: no importa a quién se lo graves, el más inelástico es el que termina pagando más",
+        "Del más inelástico: no importa a quién se lo graves, el más inelástico es el que termina pagando más",
         "Del tamaño del impuesto: mientras más grande, más paga la empresa"
       ],
       "correcta": 2,
@@ -35,10 +35,10 @@
       "nivel": "comprension",
       "enunciado": "Después del impuesto aparecen dos precios distintos.\n\n¿Cuál queda arriba y por qué?",
       "opciones": [
-        "El precio de VENTA arriba, porque el productor termina cobrando más",
+        "El precio de venta arriba, porque el productor termina cobrando más",
         "Los dos quedan al mismo nivel: solo cambia la cantidad",
         "El Pc arriba, pero solo cuando el impuesto se le grava a la oferta",
-        "El precio de COMPRA arriba y el de VENTA abajo: la diferencia entre los dos es exactamente el impuesto, que se lo queda el Estado"
+        "El precio de compra arriba y el de venta abajo: la diferencia entre los dos es exactamente el impuesto, que se lo queda el Estado"
       ],
       "correcta": 3,
       "explicacion": "El comprador desembolsa más de lo que recibe el vendedor, y ese hueco entre los dos precios es el impuesto. Multiplicado por la cantidad transada te da el rectángulo de la recaudación."
@@ -114,9 +114,9 @@
       "enunciado": "JEFE 2/3. En el gráfico con impuesto,\n\n¿dónde se ubican la cantidad transada y la pérdida de eficiencia social?",
       "opciones": [
         "La Qt es la cantidad de equilibrio de siempre, y la PES queda a la izquierda de ella",
-        "La Qt está donde EMPIEZA el rectángulo, y la PES queda a la derecha del equilibrio",
+        "La Qt está donde empieza el rectángulo, y la PES queda a la derecha del equilibrio",
         "La PES es todo el rectángulo de la recaudación",
-        "La Qt está donde TERMINA el rectángulo del impuesto, y la PES es el triangulito que queda entre la Qt y la Q de equilibrio"
+        "La Qt está donde termina el rectángulo del impuesto, y la PES es el triangulito que queda entre la Qt y la Q de equilibrio"
       ],
       "correcta": 3,
       "explicacion": "Dibujas el rectángulo entre la oferta y la demanda con la altura del impuesto: donde termina, ahí está la cantidad transada. Y entre esa Qt y la Qe original queda siempre el triángulo de la pérdida de eficiencia social."
@@ -129,7 +129,7 @@
         "Que las empresas absorben todo el impuesto y el consumidor no siente nada",
         "Que el impuesto se reparte por igual entre los dos lados",
         "Que no se puede saber sin conocer primero el monto del impuesto",
-        "Que el grueso del impuesto lo termina pagando el CONSUMIDOR, aunque la imposición haya sido sobre la empresa"
+        "Que el grueso del impuesto lo termina pagando el consumidor, aunque la imposición haya sido sobre la empresa"
       ],
       "correcta": 3,
       "explicacion": "Es el tercer caso de la clase, y el que más se parece al Perú. El gobierno puede anunciar que solo grava a las empresas, pero como el consumidor no puede dejar de comprar, es él quien termina cargando con la mayor parte."

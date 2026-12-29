@@ -9,8 +9,8 @@
       "nivel": "reconocimiento",
       "enunciado": "Pregunta de examen sobre la LEY DE UTILIDAD MARGINAL DECRECIENTE.\n\n¿Qué es exactamente lo que dice esa ley?",
       "opciones": [
-        "Que la utilidad TOTAL disminuye conforme aumenta el consumo del bien",
-        "Que la utilidad ADICIONAL por unidad consumida DISMINUYE conforme aumenta el consumo del bien",
+        "Que la utilidad total disminuye conforme aumenta el consumo del bien",
+        "Que la utilidad adicional por unidad consumida disminuye conforme aumenta el consumo del bien",
         "Que la utilidad marginal es negativa desde la primera unidad",
         "Que el consumidor deja de consumir el bien cuando su precio sube"
       ],
@@ -22,7 +22,7 @@
       "nivel": "comprension",
       "enunciado": "Hay una regla que ordena todo el capítulo: «todo marginal es la pendiente de su curva total».\n\n¿De qué curva es pendiente la utilidad marginal, y de qué curva es pendiente la TMgS?",
       "opciones": [
-        "La UMg es la pendiente de la curva de utilidad TOTAL, y la TMgS la de la curva de INDIFERENCIA",
+        "La UMg es la pendiente de la curva de utilidad total, y la TMgS la de la curva de indiferencia",
         "Las dos son pendientes de la restricción presupuestaria",
         "La UMg es la pendiente de la curva de indiferencia, y la TMgS la de la utilidad total",
         "La UMg sí es una pendiente, pero la TMgS no es pendiente de ninguna curva"
@@ -37,7 +37,7 @@
       "opciones": [
         "En el 1er plato, porque ahí la UMg es la más alta de todas",
         "En el 3er plato, porque es el último con UMg positiva",
-        "En el 4to plato, porque ahí la UMg es CERO",
+        "En el 4to plato, porque ahí la UMg es cero",
         "En el 5to plato, porque comió más que en todos los anteriores"
       ],
       "correcta": 2,
@@ -51,7 +51,7 @@
         "4 útiles, que es la utilidad de la última gaseosa",
         "7 útiles, que es el promedio de las tres",
         "40 útiles, multiplicando 10 × 4",
-        "21 útiles, porque la UT se obtiene SUMANDO las utilidades marginales de cada unidad"
+        "21 útiles, porque la UT se obtiene sumando las utilidades marginales de cada unidad"
       ],
       "correcta": 3,
       "explicacion": "La UT acumulada es la suma de las UMg: 10 + 7 + 4 = 21 útiles. Es el camino inverso del cuadro: de UT a UMg se resta, y de UMg a UT se suma."
@@ -88,9 +88,9 @@
       "enunciado": "Pregunta de examen sobre la RESTRICCIÓN PRESUPUESTARIA.\n\n¿Cuál de estas afirmaciones es la CORRECTA?",
       "opciones": [
         "Su pendiente es la tasa marginal de sustitución del consumidor",
-        "Muestra las cantidades MÍNIMAS que el consumidor debe comprar",
-        "En todos sus puntos se gasta el ingreso completo, y muestra las cantidades MÁXIMAS que se pueden comprar",
-        "Indica lo que el consumidor QUIERE comprar, no lo que puede comprar"
+        "Muestra las cantidades mínimas que el consumidor debe comprar",
+        "En todos sus puntos se gasta el ingreso completo, y muestra las cantidades máximas que se pueden comprar",
+        "Indica lo que el consumidor quiere comprar, no lo que puede comprar"
       ],
       "correcta": 2,
       "explicacion": "La recta es lo que el consumidor PUEDE comprar: sobre ella el gasto iguala al ingreso y marca los máximos. Su pendiente es el ratio de precios, nunca la TMgS."
@@ -100,7 +100,7 @@
       "nivel": "aplicacion",
       "enunciado": "Un consumidor tiene M = 500 soles, Px = 10 y Py = 20. Su ingreso sube 40% y AMBOS precios suben 20%.\n\n¿Qué le pasa a su restricción presupuestaria?",
       "opciones": [
-        "Se desplaza a la DERECHA en paralelo: los interceptos se multiplican por 1,4/1,2 = 1,167 y la pendiente no cambia",
+        "Se desplaza a la derecha en paralelo: los interceptos se multiplican por 1,4/1,2 = 1,167 y la pendiente no cambia",
         "Se desplaza a la izquierda en paralelo, porque los precios subieron",
         "No se mueve, porque tanto el ingreso como los precios subieron",
         "Se vuelve más empinada, porque el ingreso subió más que los precios"
@@ -115,7 +115,7 @@
       "opciones": [
         "Se triplica: se va tres veces más a la derecha",
         "Se reduce a la tercera parte",
-        "NO SE MUEVE: los interceptos se multiplican por 3/3 = 1 y la pendiente tampoco cambia",
+        "No se mueve: los interceptos se multiplican por 3/3 = 1 y la pendiente tampoco cambia",
         "Se vuelve más plana, aunque los interceptos queden iguales"
       ],
       "correcta": 2,
@@ -128,7 +128,7 @@
       "opciones": [
         "Que la TMgS sea cero y que le sobre algo de ingreso",
         "Que compre la misma cantidad de los dos bienes y que los precios sean iguales",
-        "Que se cumpla la condición de maximización TMgS = Px/Py y que se gaste TODO el ingreso",
+        "Que se cumpla la condición de maximización TMgS = Px/Py y que se gaste todo el ingreso",
         "Que la UMg de los dos bienes sea igual y que ahorre una parte"
       ],
       "correcta": 2,
@@ -153,7 +153,7 @@
       "enunciado": "Un consumidor gasta todo su ingreso y en su canasta actual tiene UMgX = 20, UMgY = 30, Px = 2 y Py = 5.\n\n¿Su canasta es la óptima? Y si no lo es, ¿qué debería hacer?",
       "opciones": [
         "Sí es óptima, porque ya gasta todo su ingreso",
-        "No lo es: como 20/2 = 10 es mayor que 30/5 = 6, debe comprar MÁS de X y MENOS de Y",
+        "No lo es: como 20/2 = 10 es mayor que 30/5 = 6, debe comprar más de X y menos de Y",
         "No lo es: como 20/2 = 10 es mayor que 30/5 = 6, debe comprar más de Y y menos de X",
         "No lo es: debe comprar más de los dos bienes al mismo tiempo"
       ],
@@ -192,7 +192,7 @@
       "enunciado": "JEFE 3/3. Un alumno dibuja una curva de indiferencia que CORTA la recta presupuestaria en DOS puntos distintos.\n\n¿Qué se puede afirmar de esas dos canastas?",
       "opciones": [
         "Las dos son óptimas, porque están sobre la recta y gastan todo el ingreso",
-        "Ninguna es la óptima: todavía se puede llegar a una curva más alejada del origen, y la óptima TOCA la recta en un solo punto",
+        "Ninguna es la óptima: todavía se puede llegar a una curva más alejada del origen, y la óptima toca la recta en un solo punto",
         "Son inalcanzables, porque quedan fuera del presupuesto",
         "Son óptimas solo si los dos precios son iguales"
       ],

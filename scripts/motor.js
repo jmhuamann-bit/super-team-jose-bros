@@ -25,6 +25,9 @@ export function crearJuego(lienzo, nivel, eventos) {
     vidas: CFG.VIDAS, monedas: 0, xp: 0,
     aciertos: 0, intentos: 0, resueltos: 0,
     tiempo: 0,            // segundos jugados (no corre durante las preguntas)
+    tiempoReal: 0,        // segundos de verdad: recorrido MÁS lo que tarda en responder
+    tiempoPensando: 0,    // de los anteriores, los que se fueron dentro de las preguntas
+    respuestas: [],       // lo que tardó en contestar cada bicho, en segundos
     corriendo: false, pausa: false, terminado: false,
     grande: false,        // con la estrella aguanta un golpe sin perder vida
     turbo: 0,             // cuadros que le quedan a la chicha energética
@@ -357,7 +360,17 @@ export function crearJuego(lienzo, nivel, eventos) {
     lanzarPregunta(entidad, esJefe, pregunta, nombre, sprite);
   }
 
+  /** Una palmada en la espalda según lo que tardó en contestar. */
+  function felicitar(seg) {
+    const s = Math.round(seg);
+    if (s <= 8) return `¡Volando! ${s} s ⚡`;
+    if (s <= 15) return `¡Buen ritmo! ${s} s 👏`;
+    if (s <= 30) return `¡Bien pensado! ${s} s 💭`;
+    return `¡Resuelto! ${s} s 💪`;
+  }
+
   function lanzarPregunta(entidad, esJefe, pregunta, nombre, sprite) {
+    const abierta = est.tiempoReal;   // para saber cuánto tardó en decidirse
     eventos.onPregunta({
       pregunta, nombre, sprite, esJefe,
       paso: esJefe ? entidad.paso + 1 : 0,
@@ -371,8 +384,11 @@ export function crearJuego(lienzo, nivel, eventos) {
       },
     }, (acerto) => {
       est.intentos++;
+      const demoro = est.tiempoReal - abierta;
+      est.respuestas.push(demoro);
       if (acerto) {
         est.aciertos++;
+        avisar(felicitar(demoro), 120);
         est.xp += CFG.XP[pregunta.nivel] || 10;
         est.monedas += CFG.MONEDAS_ACIERTO;
         Audio.acierto();
@@ -477,6 +493,9 @@ export function crearJuego(lienzo, nivel, eventos) {
     Audio.pararMusica();
     eventos.onFin({
       tiempo: Math.round(est.tiempo),
+      tiempoReal: Math.round(est.tiempoReal),
+      tiempoPensando: Math.round(est.tiempoPensando),
+      respuestas: est.respuestas.slice(),
       monedas: est.monedas, xp: est.xp,
       aciertos: est.aciertos, intentos: est.intentos,
       vidas: est.vidas,
@@ -486,7 +505,8 @@ export function crearJuego(lienzo, nivel, eventos) {
   function refrescar() {
     eventos.onHUD?.({
       vidas: est.vidas, xp: est.xp, monedas: est.monedas,
-      tiempo: est.tiempo, resueltos: est.resueltos, total: nivel.totalRetos,
+      tiempo: est.tiempo, tiempoReal: est.tiempoReal,
+      resueltos: est.resueltos, total: nivel.totalRetos,
       pistas: est.pistas, turbo: est.turbo, grande: est.grande,
     });
   }
@@ -711,13 +731,22 @@ export function crearJuego(lienzo, nivel, eventos) {
         // cámara suave, siempre un poco adelante del jugador
         const objetivo = Math.max(0, Math.min(jug.x - 300, nivel.ancho * CFG.TILE - CFG.ANCHO_VISTA));
         cam += (objetivo - cam) * 0.12;
-        // reloj de juego
+        // reloj de pista
         if (ultimo) est.tiempo += Math.min((ahora - ultimo) / 1000, 0.1);
         if (reloj % 30 === 0) refrescar();
       }
+      if (ultimo) est.tiempoReal += Math.min((ahora - ultimo) / 1000, 0.1);
       ultimo = ahora;
     } else {
-      ultimo = ahora;   // el tiempo no corre mientras se responde
+      // el de pista se congela mientras se responde, el real no
+      if (ultimo) {
+        const trozo = Math.min((ahora - ultimo) / 1000, 0.1);
+        est.tiempoReal += trozo;
+        est.tiempoPensando += trozo;
+      }
+      // hay que refrescar también acá o el ⏳ se queda clavado durante la pregunta
+      if (reloj % 30 === 0) refrescar();
+      ultimo = ahora;
     }
     dibujar();
   }

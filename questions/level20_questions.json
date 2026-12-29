@@ -10,7 +10,7 @@
       "enunciado": "El precio de un bien aumenta en 40% y la cantidad demandada disminuye en 20%.\n\n¿Cuánto es la elasticidad precio y qué tipo de bien es?",
       "opciones": [
         "Ep = 2 en valor absoluto: elástica, porque el precio cambió más",
-        "Ep = 0,5 en valor absoluto: INELÁSTICA, porque la cantidad se movió MENOS de lo que se movió el precio",
+        "Ep = 0,5 en valor absoluto: Inelástica, porque la cantidad se movió menos de lo que se movió el precio",
         "Ep = 20, que es lo que cayó la cantidad",
         "Ep = 60, sumando los dos cambios"
       ],
@@ -23,8 +23,8 @@
       "enunciado": "La elasticidad precio de la demanda de un bien es 4 en valor absoluto.\n\n¿Cuál de estas afirmaciones es verdadera?",
       "opciones": [
         "Un aumento del precio de 4% disminuye la cantidad demandada en 1%",
-        "Un aumento del precio de 1% reduce la DEMANDA en 4%",
-        "Una reducción del precio de 1% aumenta la CANTIDAD DEMANDADA en 4%",
+        "Un aumento del precio de 1% reduce la demanda en 4%",
+        "Una reducción del precio de 1% aumenta la cantidad demandada en 4%",
         "No se puede saber, faltan datos"
       ],
       "correcta": 2,
@@ -48,7 +48,7 @@
       "nivel": "aplicacion",
       "enunciado": "La ecuación de la demanda es P = −3Q + 20 y sabes que el equilibrio está en Q = 1 y P = 17.\n\nCalcula la elasticidad precio en ese punto con la tercera fórmula.",
       "opciones": [
-        "Ep = −5,67: despejas Q = (20 − P)/3, así que la derivada es −1/3, y eso por 17/1 da −5,67. Es ELÁSTICA",
+        "Ep = −5,67: despejas Q = (20 − P)/3, así que la derivada es −1/3, y eso por 17/1 da −5,67. Es elástica",
         "Ep = −3, que es la pendiente de la ecuación",
         "Ep = −17, que es el precio de equilibrio",
         "Ep = −0,18, invirtiendo el resultado"
@@ -64,7 +64,7 @@
         "La elasticidad precio será igual que la pendiente de la demanda, en valor absoluto",
         "La elasticidad precio será constante a lo largo de toda la demanda",
         "El ingreso por ventas será el mismo en todos los puntos de la demanda",
-        "NINGUNA de las anteriores: en una recta la pendiente es constante pero la elasticidad NO, y el ingreso por ventas cambia punto por punto"
+        "Ninguna de las anteriores: en una recta la pendiente es constante pero la elasticidad no, y el ingreso por ventas cambia punto por punto"
       ],
       "correcta": 3,
       "explicacion": "Sobre una misma recta la elasticidad va de infinito en el eje del precio hasta cero en el eje de la cantidad, pasando por unitaria justo en el medio. Por eso el ingreso por ventas sube, llega a su máximo y baja."
@@ -76,7 +76,7 @@
       "opciones": [
         "2,5",
         "2",
-        "1: arriba va 10 entre el promedio 15 y abajo −2 entre el promedio 3, y el cociente da −1. Es UNITARIA",
+        "1: arriba va 10 entre el promedio 15 y abajo −2 entre el promedio 3, y el cociente da −1. Es unitaria",
         "0,5"
       ],
       "correcta": 2,
@@ -87,7 +87,7 @@
       "nivel": "comprension",
       "enunciado": "Te contrata una empresa que quiere aumentar su ingreso por ventas.\n\n¿En cuál de estos casos le recomiendas SUBIR el precio?",
       "opciones": [
-        "Si el bien es INELÁSTICO por el lado de la demanda",
+        "Si el bien es inelástico por el lado de la demanda",
         "Si el bien es elástico por el lado de la demanda",
         "Si el bien tiene elasticidad ingreso igual a cero",
         "Si el bien es normal"
@@ -103,7 +103,7 @@
         "Que el bien es normal",
         "Que el bien es inferior",
         "Que la elasticidad precio de la demanda es unitaria",
-        "Que el mercado viene operando en el tramo INELÁSTICO de la demanda"
+        "Que el mercado viene operando en el tramo inelástico de la demanda"
       ],
       "correcta": 3,
       "explicacion": "Al contraerse la oferta sube el precio y cae la cantidad. Que el gasto igual aumente solo puede pasar si la cantidad cayó poquito, y eso es el tramo inelástico. Por eso es FALSO que una contracción de la oferta SIEMPRE suba el ingreso por ventas."
@@ -113,8 +113,8 @@
       "nivel": "aplicacion",
       "enunciado": "El ingreso de un consumidor sube 30% y como resultado su cantidad demandada de manzanas sube 10%. En otro mercado, el precio del bien A sube 3% y la cantidad demandada del bien B cae 0,3%.\n\n¿Qué se concluye de cada caso?",
       "opciones": [
-        "Las manzanas son un bien INFERIOR y A y B son sustitutos",
-        "Las manzanas son un bien NORMAL (Ei = 0,33, positiva) y A y B son COMPLEMENTARIOS (Ec = −0,1, negativa)",
+        "Las manzanas son un bien inferior y A y B son sustitutos",
+        "Las manzanas son un bien normal (Ei = 0,33, positiva) y A y B son complementarios (Ec = −0,1, negativa)",
         "Las manzanas son un bien normal y A y B no están relacionados",
         "No se puede concluir nada: falta la elasticidad precio de cada uno"
       ],
@@ -128,7 +128,7 @@
       "opciones": [
         "Se mide por el área sobre la oferta y bajo la demanda",
         "Mide la diferencia entre el precio que el consumidor paga y el precio mínimo que estaba dispuesto a pagar",
-        "Mide la diferencia entre el PRECIO MÁXIMO que estaba dispuesto a pagar y el precio que realmente paga",
+        "Mide la diferencia entre el precio máximo que estaba dispuesto a pagar y el precio que realmente paga",
         "Siempre es igual que la pérdida de eficiencia social"
       ],
       "correcta": 2,
@@ -154,7 +154,7 @@
       "opciones": [
         "Jon Nieves no comprará el TV",
         "Su excedente del consumidor será S/ 45",
-        "MÁS DE UNA es verdadera: sí comprará el TV Y su excedente será S/ 15",
+        "Más de una es verdadera: sí comprará el TV Y su excedente será S/ 15",
         "Su excedente del consumidor será S/ 15"
       ],
       "correcta": 2,
@@ -166,7 +166,7 @@
       "enunciado": "JEFE 1/3. La demanda es MÁS INELÁSTICA que la oferta y el Estado aplica un impuesto A LOS PRODUCTORES.\n\n¿Quiénes terminan asumiendo la mayor parte?",
       "opciones": [
         "Los productores, porque a ellos se les cobra",
-        "Los CONSUMIDORES: la mayor carga la asume siempre el lado MÁS INELÁSTICO, sin importar a quién se le cobre el impuesto",
+        "Los consumidores: la mayor carga la asume siempre el lado más inelástico, sin importar a quién se le cobre el impuesto",
         "Ambos en igual magnitud, porque el impuesto se reparte mitad y mitad",
         "Los impuestos son un gasto para el Estado, así que no los asume nadie del mercado"
       ],
@@ -180,8 +180,8 @@
       "opciones": [
         "Si la demanda tiene elasticidad precio igual a cero y se pone un impuesto al productor, el impuesto lo asume completamente el productor",
         "Un subsidio genera una ganancia de eficiencia social",
-        "Un impuesto recae más sobre el consumidor solo si la cantidad demandada responde MÁS al precio que la ofertada",
-        "NINGUNA de las anteriores es verdadera"
+        "Un impuesto recae más sobre el consumidor solo si la cantidad demandada responde más al precio que la ofertada",
+        "Ninguna de las anteriores es verdadera"
       ],
       "correcta": 3,
       "explicacion": "Con elasticidad cero lo paga todo el CONSUMIDOR, no el productor. El subsidio genera PÉRDIDA de eficiencia, no ganancia. Y el impuesto recae más sobre el consumidor cuando su cantidad responde MENOS, no más."
@@ -191,7 +191,7 @@
       "nivel": "comprension",
       "enunciado": "JEFE 3/3. El gobierno fija un precio máximo EXACTAMENTE en el nivel de equilibrio del mercado.\n\n¿Qué ocurre?",
       "opciones": [
-        "NADA: un precio máximo solo tiene efecto si queda POR DEBAJO del equilibrio; puesto justo ahí, o por encima, la ley se cumple sola",
+        "Nada: un precio máximo solo tiene efecto si queda por debajo del equilibrio; puesto justo ahí, o por encima, la ley se cumple sola",
         "Disminuye el excedente del consumidor",
         "Las curvas de demanda y oferta se desplazan hacia la izquierda",
         "Se genera escasez y aparece un mercado negro"

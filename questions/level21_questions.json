@@ -9,7 +9,7 @@
       "nivel": "reconocimiento",
       "enunciado": "En el enfoque CARDINAL la felicidad se mide en útiles.\n\n¿Qué diferencia hay entre utilidad total y utilidad marginal?",
       "opciones": [
-        "La UT es la felicidad ACUMULADA y la UMg es la felicidad ADICIONAL que te da una unidad más",
+        "La UT es la felicidad acumulada y la UMg es la felicidad adicional que te da una unidad más",
         "La UT es la felicidad de hoy y la UMg la de mañana",
         "Son lo mismo, solo cambia el nombre",
         "La UT se mide en soles y la UMg en útiles"
@@ -23,7 +23,7 @@
       "enunciado": "Piezas de pollo y utilidad total:\n0 → 0 · 1 → 100 · 2 → 175 · 3 → 225 · 4 → 250 · 5 → 250 · 6 → 225\n\n¿Cuál es la utilidad marginal de la 3ra y de la 6ta pieza?",
       "opciones": [
         "225 y 225, que son las utilidades totales",
-        "50 y −25: la UMg es la diferencia entre una UT y la anterior, y la sexta pieza ya te QUITA felicidad",
+        "50 y −25: la UMg es la diferencia entre una UT y la anterior, y la sexta pieza ya te quita felicidad",
         "50 y 25, porque la UMg nunca puede ser negativa",
         "75 y 0"
       ],
@@ -38,7 +38,7 @@
         "Sí, siempre: si la marginal cae, la total cae",
         "Sí, pero solo a partir de la primera unidad",
         "No se puede saber sin conocer el precio del bien",
-        "NO: mientras la UMg siga siendo POSITIVA la UT sigue SUBIENDO, solo que más despacio. Recién cae cuando la UMg se vuelve negativa"
+        "No: mientras la UMg siga siendo positiva la UT sigue subiendo, solo que más despacio. Recién cae cuando la UMg se vuelve negativa"
       ],
       "correcta": 3,
       "explicacion": "Es la confusión más repetida del tema. Que cada pieza te dé menos alegría que la anterior no significa que estés peor: sigues sumando felicidad hasta que una pieza te empiece a restar."
@@ -50,7 +50,7 @@
       "opciones": [
         "En la séptima, donde la UT es 175",
         "En la primera, porque es la que más UMg da",
-        "En la QUINTA: ahí la UMg llega a 0 y la UT toca su MÁXIMO de 250",
+        "En la quinta: ahí la UMg llega a 0 y la UT toca su máximo de 250",
         "En la sexta, donde la UMg ya es −25"
       ],
       "correcta": 2,
@@ -62,7 +62,7 @@
       "enunciado": "El enfoque ORDINAL parte de cuatro supuestos.\n\n¿Cuál de estos NO es uno de ellos?",
       "opciones": [
         "Un consumidor y dos bienes",
-        "Que la felicidad se pueda MEDIR en útiles",
+        "Que la felicidad se pueda medir en útiles",
         "Transitividad: si A es mejor que B y B mejor que C, entonces A es mejor que C",
         "No saturación: más es siempre mejor que menos"
       ],
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "¿Por qué la curva de indiferencia se llama así, y qué pasa si dos curvas de indiferencia se cruzan?",
       "opciones": [
-        "Se llama así porque une canastas que dan la MISMA felicidad, y si dos se cruzaran ese punto tendría dos niveles de utilidad distintos: se rompe la transitividad",
+        "Se llama así porque une canastas que dan la misma felicidad, y si dos se cruzaran ese punto tendría dos niveles de utilidad distintos: se rompe la transitividad",
         "Se llama así porque al consumidor no le importa el precio, y cruzarse es normal",
         "Se llama así porque une canastas de igual precio, y cruzarse indica un cambio de ingreso",
         "Se llama así porque une canastas indiferentes, y cruzarse solo significa que el consumidor cambió de gustos"
@@ -89,7 +89,7 @@
       "opciones": [
         "Sí, cóncava al origen",
         "Es una recta, porque los bienes son sustitutos perfectos",
-        "NO: es CONVEXA al origen, y esa forma sale justo de que la TMgS va disminuyendo",
+        "No: es convexa al origen, y esa forma sale justo de que la TMgS va disminuyendo",
         "Depende del ingreso del consumidor"
       ],
       "correcta": 2,
@@ -102,7 +102,7 @@
       "opciones": [
         "Que las gaseosas cuestan el doble que las galletas",
         "Que consumes 2 galletas por cada gaseosa",
-        "Que estoy dispuesto a ceder 2 GALLETAS para obtener 1 gaseosa adicional, y así quedarme en la misma curva de indiferencia",
+        "Que estoy dispuesto a ceder 2 galletas para obtener 1 gaseosa adicional, y así quedarme en la misma curva de indiferencia",
         "Que mi utilidad total es 2"
       ],
       "correcta": 2,
@@ -116,7 +116,7 @@
         "Se mantiene igual: la TMgS es constante a lo largo de la curva",
         "Aumenta al avanzar a la derecha, porque tienes más de X",
         "No se puede saber sin conocer la utilidad total",
-        "DISMINUYE conforme avanzas a la derecha: mientras menos galletas te quedan, más las valoras y menos estás dispuesto a soltar"
+        "Disminuye conforme avanzas a la derecha: mientras menos galletas te quedan, más las valoras y menos estás dispuesto a soltar"
       ],
       "correcta": 3,
       "explicacion": "Con un millón sueltas montones sin pestañear; con dos no sueltas casi nada. Esa TMgS que se va achicando es exactamente lo que le da a la curva de indiferencia su forma convexa."
@@ -140,7 +140,7 @@
       "enunciado": "Sube el ingreso M y los dos precios se mantienen iguales.\n\n¿Qué le pasa a la restricción presupuestaria?",
       "opciones": [
         "Rota desde el eje Y, porque cambia la relación de precios",
-        "Se desplaza PARALELA hacia afuera: los dos interceptos crecen y la pendiente −Px/Py no cambia",
+        "Se desplaza paralela hacia afuera: los dos interceptos crecen y la pendiente −Px/Py no cambia",
         "No se mueve, porque la pendiente es la misma",
         "Se desplaza paralela hacia adentro"
       ],
@@ -155,7 +155,7 @@
         "Una recta con pendiente −1, como siempre",
         "Un punto, porque no se puede comprar nada",
         "Una recta vertical en X = 100",
-        "Una recta HORIZONTAL en Y = 100, con pendiente CERO: puedes llevar todo el X que quieras sin gastar un sol, y el ingreso completo se va en Y"
+        "Una recta horizontal en Y = 100, con pendiente cero: puedes llevar todo el X que quieras sin gastar un sol, y el ingreso completo se va en Y"
       ],
       "correcta": 3,
       "explicacion": "Como la pendiente es −Px/Py y el Px vale cero, la recta queda plana. Este es uno de los casos especiales de restricción PARTIDA que le gusta preguntar al profe."
@@ -165,7 +165,7 @@
       "nivel": "aplicacion",
       "enunciado": "JEFE 1/3. Tienes M = 100. Las primeras 5 unidades de X las REGALAN y a partir de ahí Px = 2 y Py = 1.\n\n¿Cómo queda tu restricción presupuestaria?",
       "opciones": [
-        "PARTIDA: mientras X es menor que 5 va HORIZONTAL en Y = 100, y desde X = 5 aparece la pendiente −2 con la ecuación Y = 110 − 2X",
+        "Partida: mientras X es menor que 5 va horizontal en Y = 100, y desde X = 5 aparece la pendiente −2 con la ecuación Y = 110 − 2X",
         "Una sola recta con pendiente −2 desde el origen",
         "Una sola recta con pendiente −0,5",
         "Horizontal en Y = 100 en todo su recorrido, porque el X siempre es gratis"
@@ -180,7 +180,7 @@
       "opciones": [
         "Se desplaza paralela hacia afuera, porque subió el ingreso",
         "Se desplaza paralela hacia adentro, porque subieron los precios",
-        "NO SE MUEVE: los interceptos M/Px y M/Py quedan iguales y la pendiente −Px/Py también, porque la proporción se cancela arriba y abajo",
+        "No se mueve: los interceptos M/Px y M/Py quedan iguales y la pendiente −Px/Py también, porque la proporción se cancela arriba y abajo",
         "Rota desde el eje X"
       ],
       "correcta": 2,
@@ -192,7 +192,7 @@
       "enunciado": "JEFE 3/3. Cierras la clase juntando las dos mitades del capítulo.\n\n¿Quién representa LO QUE QUIERO y quién LO QUE PUEDO?",
       "opciones": [
         "La curva de indiferencia representa lo que puedo y la restricción lo que quiero",
-        "La CURVA DE INDIFERENCIA es lo que quiero (las preferencias) y la RESTRICCIÓN PRESUPUESTARIA es lo que puedo (el dinero)",
+        "La curva de indiferencia es lo que quiero (las preferencias) y la restricción presupuestaria es lo que puedo (el dinero)",
         "Las dos representan lo mismo desde ángulos distintos",
         "La utilidad marginal es lo que quiero y la utilidad total lo que puedo"
       ],

@@ -11,7 +11,7 @@
       "opciones": [
         "El impuesto, porque el Estado mete plata al mercado",
         "El precio máximo, porque al estar más barato la gente se lleva más",
-        "El SUBSIDIO: es la única que expande una curva; las otras tres terminan achicando la cantidad transada",
+        "El subsidio: es la única que expande una curva; las otras tres terminan achicando la cantidad transada",
         "El precio mínimo, porque los productores se animan a producir más"
       ],
       "correcta": 2,
@@ -23,7 +23,7 @@
       "enunciado": "Alimentos con alto contenido de azúcar. El gobierno quiere TRES cosas a la vez: que se transe menos, que el consumidor quede mejor y recaudar. Compara un impuesto a los productores contra un precio máximo fijado justo en el precio que los productores recibirían después de ese impuesto.\n\n¿Qué le recomiendas?",
       "opciones": [
         "El impuesto, porque cumple los tres objetivos de golpe",
-        "NINGUNA cumple los tres: las dos dejan la misma cantidad transada y la misma PES, pero el impuesto cumple el 1 y el 3, y el techo cumple el 1 y el 2",
+        "Ninguna cumple los tres: las dos dejan la misma cantidad transada y la misma PES, pero el impuesto cumple el 1 y el 3, y el techo cumple el 1 y el 2",
         "El precio máximo, porque abarata, reduce el consumo y de paso ordena el mercado",
         "Son idénticas en todo, así que se puede elegir cualquiera"
       ],
@@ -49,7 +49,7 @@
       "enunciado": "Mismos cigarros (P = 10 − 2Q y P = 1 + Q), con equilibrio libre en Q = 3 y P = 4. El gobierno duda entre un IMPUESTO de S/ 1,5 a la demanda y el PRECIO MÍNIMO de S/ 5,5.\n\nSi el objetivo es reducir lo más posible el consumo, ¿cuál implementa?",
       "opciones": [
         "El impuesto, porque deja Qt = 2,5, menos que los 2,25 del precio mínimo",
-        "El PRECIO MÍNIMO: deja Qt = 2,25 frente a los 2,5 del impuesto, así que recorta más el consumo",
+        "El precio mínimo: deja Qt = 2,25 frente a los 2,5 del impuesto, así que recorta más el consumo",
         "Da igual: las dos dejan la misma cantidad transada",
         "El impuesto, porque además de reducir el consumo recauda 3,75"
       ],
@@ -64,7 +64,7 @@
         "El precio mínimo, con una PES de 0,84375",
         "El impuesto, con una PES de 3,75, que es lo que recauda el Estado",
         "Las dos tienen la misma PES, así que el criterio no sirve para decidir",
-        "El IMPUESTO: su PES es 0,375 contra los 0,84375 del precio mínimo"
+        "El impuesto: su PES es 0,375 contra los 0,84375 del precio mínimo"
       ],
       "correcta": 3,
       "explicacion": "La PES es la brecha entre demanda y oferta en la cantidad transada, por las unidades perdidas, partido en dos. Impuesto: 1,5 × 0,5 / 2 = 0,375. Precio mínimo: en Q = 2,25 la brecha es 5,5 − 3,25 = 2,25, y 2,25 × 0,75 / 2 = 0,84375."
@@ -76,7 +76,7 @@
       "opciones": [
         "Que el gobierno reparte el bien por sorteo entre todos los interesados",
         "Que la oferta es perfectamente elástica",
-        "El RACIONAMIENTO EFICIENTE: las poquitas unidades que quedan se las llevan quienes más valoran el bien",
+        "El racionamiento eficiente: las poquitas unidades que quedan se las llevan quienes más valoran el bien",
         "Que en este mercado no hay pérdida de eficiencia social"
       ],
       "correcta": 2,
@@ -87,7 +87,7 @@
       "nivel": "comprension",
       "enunciado": "Medicamentos retrovirales: la dosis es fija, diaria e ininterrumpida, o el tratamiento no funciona.\n\n¿Cómo hay que dibujar la demanda de ese mercado?",
       "opciones": [
-        "Perfectamente INELÁSTICA, o sea vertical: el paciente necesita la misma dosis cueste lo que cueste",
+        "Perfectamente inelástica, o sea vertical: el paciente necesita la misma dosis cueste lo que cueste",
         "Perfectamente elástica, horizontal: los pacientes se van al laboratorio que cobre menos",
         "Con pendiente negativa normal, como la de cualquier otra medicina",
         "Vertical, y justamente por eso un precio máximo no puede generar escasez"
@@ -103,7 +103,7 @@
         "El precio máximo, porque no le cuesta un sol al Estado",
         "Da igual cuál: el paciente termina pagando lo mismo en las dos",
         "El subsidio, pero solo porque le deja más excedente al laboratorio",
-        "El SUBSIDIO: con demanda vertical la cantidad no se mueve, así que no hay escasez y la PES es CERO, mientras que el techo hunde la oferta y deja pacientes sin tratamiento"
+        "El subsidio: con demanda vertical la cantidad no se mueve, así que no hay escasez y la PES es cero, mientras que el techo hunde la oferta y deja pacientes sin tratamiento"
       ],
       "correcta": 3,
       "explicacion": "Las dos dejan al paciente pagando lo mismo, pero con el techo la medicina solo alcanza para unos cuantos. El subsidio mantiene atendida a toda la cola y no destruye ningún intercambio: por eso su PES es cero."
@@ -113,7 +113,7 @@
       "nivel": "aplicacion",
       "enunciado": "JEFE 2/3. Mercado laboral: la demanda de trabajadores es p = 1000 − q y la oferta es p = q, con p el salario por trabajador en soles. El equilibrio está en q = 500 y p = 500. El Estado fija un SALARIO MÍNIMO de S/ 850 y tiene cómo hacerlo cumplir.\n\n¿Qué pasa con el empleo?",
       "opciones": [
-        "El empleo CAE a 150 y el desempleo es de 700: las empresas solo contratan 150 y se ofrecen 850, o sea 350 despedidos más 350 que recién salen a buscar",
+        "El empleo cae a 150 y el desempleo es de 700: las empresas solo contratan 150 y se ofrecen 850, o sea 350 despedidos más 350 que recién salen a buscar",
         "El empleo sube a 850, porque con un salario más alto se ofrecen más trabajadores",
         "El empleo se queda en 500 y lo único que cambia es el salario",
         "El empleo cae a 150 y el desempleo es de 350"
@@ -129,7 +129,7 @@
         "Sí logra las dos cosas, y además mejora a la sociedad porque todos ganan excedente",
         "No logra nada: el subsidio se lo queda enterito la empresa",
         "Logra subir el empleo a 850, pero el salario del trabajador se cae a 150",
-        "Logra las DOS: se contratan 850 y el trabajador recibe 850 mientras la empresa paga de su bolsillo solo 150. Pero la sociedad pierde: la PES es 122 500, la misma que deja el salario mínimo"
+        "Logra las dos: se contratan 850 y el trabajador recibe 850 mientras la empresa paga de su bolsillo solo 150. Pero la sociedad pierde: la PES es 122 500, la misma que deja el salario mínimo"
       ],
       "correcta": 3,
       "explicacion": "La demanda subsidiada es p = 1700 − q y contra la oferta da q = 850. El Estado gasta 595 000 para empujar el mercado más allá de su equilibrio, y ese exceso deja exactamente la misma PES que el salario mínimo."

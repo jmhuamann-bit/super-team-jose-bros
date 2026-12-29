@@ -25,7 +25,7 @@
         "Que grafiques en vez de calcular",
         "Que halles el equilibrio sin usar la oferta",
         "Que conviertas la demanda en oferta",
-        "Que te den la de MERCADO y halles una individual: ahí se RESTA, no se suma"
+        "Que te den la de mercado y halles una individual: ahí se resta, no se suma"
       ],
       "correcta": 3,
       "explicacion": "Es la misma balanza pero al revés. Si mercado = conocida + desconocida, entonces desconocida = mercado − conocida. Ojo con el detalle que casi todos fallan: esa resta solo vale en el tramo donde las DOS ya están dentro del mercado, no en todo el rango de precios."
@@ -129,7 +129,7 @@
         "Se usan solo los cortes de la demanda, que es la que manda",
         "Se usan solo los cortes de la oferta, que es la que fija el precio mínimo",
         "Se multiplican los cortes de los dos lados",
-        "Se juntan TODOS los cortes de los dos lados en una sola recta: 2 · 2,5 · 3,33 · 5 · 10, y se prueba intervalo por intervalo"
+        "Se juntan todos los cortes de los dos lados en una sola recta: 2 · 2,5 · 3,33 · 5 · 10, y se prueba intervalo por intervalo"
       ],
       "correcta": 3,
       "explicacion": "Es el único paso que cambia respecto de la recetita normal. Un intervalo sirve solo si ahí adentro las DOS fórmulas son válidas al mismo tiempo, así que los cortes de ambos lados parten la recta. Acá, probando el intervalo de 3,33 a 5 sale P = 8,4, que se escapa y se descarta; en el de 5 a 10 sale 7P = 52, o sea P ≈ 7,43 con Q ≈ 10,29, y ese sí cae dentro. A ese precio solo compra el grupo de los mayores de 46, porque los otros dos tienen topes de 2,5 y 3,33."

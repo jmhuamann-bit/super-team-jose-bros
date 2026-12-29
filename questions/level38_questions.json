@@ -11,7 +11,7 @@
       "opciones": [
         "Cierra ya mismo en los dos casos: con 18 está perdiendo plata y no hay más que hablar",
         "Sigue en los dos casos: mientras el precio sea positivo siempre conviene producir",
-        "En el corto sigue, porque 18 le cubre el variable medio; en el largo SE VA",
+        "En el corto sigue, porque 18 le cubre el variable medio; en el largo se va",
         "En el corto cierra, y en el largo vuelve cuando el precio suba"
       ],
       "correcta": 2,
@@ -22,7 +22,7 @@
       "nivel": "comprension",
       "enunciado": "El mercado está en equilibrio de largo plazo y cada finca tiene el costo medio mínimo en 24, con ese mínimo en q = 6.\n\n¿A qué precio se vende y cuánto gana cada finca?",
       "opciones": [
-        "A 24, y el beneficio económico es CERO: el precio se pega al mínimo del CMe",
+        "A 24, y el beneficio económico es cero: el precio se pega al mínimo del CMe",
         "A más de 24, porque si no nadie se tomaría el trabajo de producir nada",
         "A 24, pero el beneficio es positivo porque el precio le iguala al costo marginal",
         "Al precio que cada finca decida, porque en el largo plazo ya eligió su tamaño"
@@ -90,7 +90,7 @@
         "Mismo precio y más cantidad: la oferta de largo plazo es horizontal igual",
         "Precio más bajo y más cantidad, con la oferta de largo plazo de pendiente negativa",
         "Mismo precio y misma cantidad, porque el largo plazo siempre vuelve al punto inicial",
-        "Precio más alto y más cantidad, con la oferta de largo plazo de pendiente POSITIVA"
+        "Precio más alto y más cantidad, con la oferta de largo plazo de pendiente positiva"
       ],
       "correcta": 3,
       "explicacion": "Eso son DESECONOMÍAS EXTERNAS: cada finca nueva que entra le sube el salario a todas, así que el mínimo del costo medio se corre hacia arriba. La oferta se expande MENOS que la demanda y el precio no alcanza a volver a 24: termina en 28, con 2200 sacos en vez de los 2400 que habría habido con costos constantes. Uniendo los equilibrios de largo plazo sale una oferta con pendiente POSITIVA."
@@ -113,7 +113,7 @@
       "nivel": "aplicacion",
       "enunciado": "El mercado del helado está en equilibrio de largo plazo. Se encarecen los insumos de la GASEOSA, que es un sustituto, así que sube la demanda de helados. Los insumos del helado no cambiaron.\n\nUna vez que todo se acomoda en el largo plazo, ¿cómo termina una heladería y cómo el mercado?",
       "opciones": [
-        "La heladería produce lo MISMO que antes, y el mercado produce más porque hay más heladerías",
+        "La heladería produce lo mismo que antes, y el mercado produce más porque hay más heladerías",
         "La heladería produce más y el mercado también, porque la demanda quedó más alta",
         "La heladería produce menos, porque ahora le toca repartirse el mercado con todas las que entraron",
         "Los dos vuelven exactamente al punto inicial, como si nunca hubiera pasado nada"

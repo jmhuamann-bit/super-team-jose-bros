@@ -7,6 +7,7 @@ const el = {
   xp: document.querySelector("#hud-xp b"),
   monedas: document.querySelector("#hud-monedas b"),
   tiempo: document.querySelector("#hud-tiempo b"),
+  real: document.querySelector("#hud-real b"),
   pistas: document.querySelector("#hud-pistas b"),
   turbo: document.getElementById("hud-turbo"),
   turboVal: document.querySelector("#hud-turbo b"),
@@ -25,11 +26,13 @@ export const HUD = {
     el.distrito.textContent = `📍 ${nombre} · ${clase}`;
   },
 
-  actualizar({ vidas, xp, monedas, tiempo, resueltos, total, pistas = 0, turbo = 0, grande = false }) {
+  actualizar({ vidas, xp, monedas, tiempo, tiempoReal = 0, resueltos, total, pistas = 0, turbo = 0, grande = false }) {
     el.vidas.textContent = String(Math.max(0, vidas));
     el.xp.textContent = xp;
     el.monedas.textContent = monedas;
     el.tiempo.textContent = reloj(tiempo);
+    // el reloj real incluye lo que tarda en responder; el otro solo la pista
+    if (el.real) el.real.textContent = reloj(tiempoReal);
     el.pistas.textContent = pistas;
     el.bichos.textContent = `👾 ${resueltos}/${total}`;
     // los poderes solo se muestran mientras están activos

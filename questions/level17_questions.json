@@ -9,9 +9,9 @@
       "nivel": "reconocimiento",
       "enunciado": "Con un SUBSIDIO también aparecen dos precios distintos.\n\n¿Cuál queda arriba?",
       "opciones": [
-        "El precio de COMPRA arriba, igual que con el impuesto",
+        "El precio de compra arriba, igual que con el impuesto",
         "Los dos quedan al mismo nivel: solo cambia la cantidad",
-        "El precio de VENTA arriba y el de COMPRA abajo: al revés que con el impuesto, porque acá el Estado PONE la diferencia",
+        "El precio de venta arriba y el de compra abajo: al revés que con el impuesto, porque acá el Estado pone la diferencia",
         "Depende de a quién se le haya dado el subsidio"
       ],
       "correcta": 2,
@@ -23,7 +23,7 @@
       "enunciado": "¿Y la cantidad transada con subsidio?\n\n¿Queda por encima o por debajo de la cantidad de equilibrio?",
       "opciones": [
         "Por debajo, igual que con el impuesto",
-        "POR ENCIMA: el subsidio empuja a transar de más, y por eso su rectángulo es más grande y se pasa de la Qe",
+        "Por encima: el subsidio empuja a transar de más, y por eso su rectángulo es más grande y se pasa de la Qe",
         "Exactamente igual a la de equilibrio",
         "Depende del tamaño del subsidio: si es chico queda por debajo"
       ],
@@ -38,7 +38,7 @@
         "No aparece: con subsidio el bienestar solo puede subir",
         "Porque el Estado se queda con una parte del subsidio en el camino",
         "Porque parte del subsidio siempre se pierde en trámites",
-        "Por una MALA ASIGNACIÓN DE RECURSOS: se produce y se consume de más en este mercado, y esa plata deja de estar disponible para otros"
+        "Por una mala asignación de recursos: se produce y se consume de más en este mercado, y esa plata deja de estar disponible para otros"
       ],
       "correcta": 3,
       "explicacion": "Pasada la cantidad de equilibrio, cada unidad extra le cuesta al productor más de lo que el consumidor la valora. La diferencia la tapa el Estado, pero es plata quemada, y encima sale de otros mercados."
@@ -48,7 +48,7 @@
       "nivel": "aplicacion",
       "enunciado": "La demanda inversa de un mercado es P = 50 − Q/100 y el gobierno le da un subsidio de 10 al DEMANDANTE.\n\n¿Cuál es la demanda subsidiada?",
       "opciones": [
-        "P = 60 − Q/100: se le SUMA el subsidio al intercepto y la pendiente no se toca",
+        "P = 60 − Q/100: se le suma el subsidio al intercepto y la pendiente no se toca",
         "P = 40 − Q/100: se le resta el subsidio al intercepto",
         "P = 50 − Q/110: se le suma el subsidio a la pendiente",
         "P = 60 − Q/110: se tocan el intercepto y la pendiente"
@@ -102,7 +102,7 @@
       "opciones": [
         "El consumidor, porque el pescado es de primera necesidad",
         "Se reparte por igual: 5 y 5",
-        "EL PRODUCTOR: se queda con 6,67 de los 10, porque su oferta (elasticidad 1) es más inelástica que la demanda (elasticidad 2)",
+        "El productor: se queda con 6,67 de los 10, porque su oferta (elasticidad 1) es más inelástica que la demanda (elasticidad 2)",
         "No se puede saber si el enunciado no dice a quién se lo dan"
       ],
       "correcta": 2,
@@ -113,7 +113,7 @@
       "nivel": "comprension",
       "enunciado": "JEFE 2/3. Un ministro propone subsidiar a los VENDEDORES de insulina y asegura que subirán mucho tanto el excedente del productor como el del consumidor. La demanda de insulina es perfectamente INELÁSTICA.\n\n¿Está bien el argumento?",
       "opciones": [
-        "No: como la demanda no se mueve, la cantidad se queda igual, el excedente del PRODUCTOR no cambia y todo el subsidio se lo lleva el consumidor",
+        "No: como la demanda no se mueve, la cantidad se queda igual, el excedente del productor no cambia y todo el subsidio se lo lleva el consumidor",
         "Sí: los dos excedentes suben de forma significativa",
         "No: con demanda perfectamente inelástica el subsidio no le llega a nadie",
         "Sí, pero solamente si el subsidio es lo bastante grande"
@@ -129,7 +129,7 @@
         "Sí: el que recibe el vale es el que se beneficia",
         "Sí, siempre que el subsidio se entregue de forma directa",
         "No, porque el subsidio siempre se lo terminan llevando las empresas",
-        "No: una cosa es a quién SE LE DA y otra quién TERMINA RECIBIÉNDOLO. No importa a quién subsidies, el MÁS INELÁSTICO se queda con más"
+        "No: una cosa es a quién se le da y otra quién termina recibiéndolo. No importa a quién subsidies, el más inelástico se queda con más"
       ],
       "correcta": 3,
       "explicacion": "Es la misma pareja imposición-incidencia de los impuestos, con el signo cambiado. En el caso de los libros, por ejemplo, le dieron el subsidio a los lectores pero la oferta era poco flexible, así que el grueso se lo llevaron los productores."

@@ -62,8 +62,8 @@
       "enunciado": "Las dos recetitas del caso típico arrancan igual: hallar la TTS, igualarla a w/r y despejar K.\n\n¿En qué se diferencian al final?",
       "opciones": [
         "En nada: las dos terminan reemplazando en la isocosto y después se compara el resultado",
-        "Maximizar reemplaza en la ISOCOSTO y minimizar reemplaza en la ISOCUANTA, según el dato",
-        "Maximizar reemplaza en la ISOCUANTA; minimizar reemplaza en la isocosto, que trae el gasto",
+        "Maximizar reemplaza en la isocosto y minimizar reemplaza en la isocuanta, según el dato",
+        "Maximizar reemplaza en la isocuanta; minimizar reemplaza en la isocosto, que trae el gasto",
         "Minimizar no necesita la condición: alcanza con comprar lo más barato de los dos factores"
       ],
       "correcta": 1,
@@ -89,7 +89,7 @@
       "opciones": [
         "Sí: una TTS por encima de w/r significa que el capital rinde más por cada sol gastado",
         "No, pero porque con funciones típicas la TTS nunca puede superar a la ratio de precios",
-        "No: con la TTS por encima de w/r hay que correrse hacia el TRABAJO, que es justo al revés",
+        "No: con la TTS por encima de w/r hay que correrse hacia el trabajo, que es justo al revés",
         "Depende del presupuesto: con poca plata conviene el capital y con mucha, el trabajo"
       ],
       "correcta": 2,
@@ -103,7 +103,7 @@
         "El gerente, porque al rendir el doble el trabajo ya está sobreutilizado en esa canasta",
         "El dueño: con un solo dato relativo no alcanza para saber hacia qué lado moverse",
         "Los dos: el gerente acierta el sentido y el dueño tiene razón en pedir los precios",
-        "Ninguno: el dato basta y dice lo contrario del gerente, hay que ir hacia el TRABAJO"
+        "Ninguno: el dato basta y dice lo contrario del gerente, hay que ir hacia el trabajo"
       ],
       "correcta": 3,
       "explicacion": "El dato ES la comparación que hace falta: PMgL/w = 2 × PMgK/r. Como el trabajo rinde el doble por sol, se contrata más trabajo y menos capital. El gerente invirtió el sentido y el dueño pide datos que no necesita: para saber hacia DÓNDE moverse alcanza con la comparación relativa."
@@ -115,7 +115,7 @@
       "opciones": [
         "M = 200 y G = 0, con Q = 100, gastando todo en el maíz, que es el insumo más barato",
         "Falta la TTS: sin ella no se puede plantear la condición de optimización del productor",
-        "M = 100 y G = 50, con Q = 50: el «CON» dice que M = 2G, y eso metido en la isocosto",
+        "M = 100 y G = 50, con Q = 50: el «con» dice que M = 2G, y eso metido en la isocosto",
         "M = 60 y G = 70, con Q = 30, repartiendo el presupuesto entre los dos insumos por igual"
       ],
       "correcta": 2,

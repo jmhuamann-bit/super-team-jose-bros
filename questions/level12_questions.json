@@ -9,7 +9,7 @@
       "nivel": "reconocimiento",
       "enunciado": "La elasticidad ARCO también se llama «punto medio» o «promedio».\n\n¿Entre qué se divide cada variación?",
       "opciones": [
-        "Entre el PROMEDIO de los dos puntos, no entre uno solo",
+        "Entre el promedio de los dos puntos, no entre uno solo",
         "Entre el punto inicial, como siempre",
         "Entre el punto final",
         "Entre la diferencia de los dos puntos"
@@ -25,7 +25,7 @@
         "También negativa",
         "Negativa solo si es elástica",
         "Puede ser cualquiera de las dos",
-        "POSITIVA: si el precio sube, la cantidad ofrecida sube"
+        "Positiva: si el precio sube, la cantidad ofrecida sube"
       ],
       "correcta": 3,
       "explicacion": "En la oferta el precio y la cantidad se mueven en la MISMA dirección, así que arriba y abajo llevan el mismo signo. Por eso acá no hace falta el «en valor absoluto»."
@@ -37,7 +37,7 @@
       "opciones": [
         "Para evitar los decimales",
         "Para que la elasticidad salga positiva",
-        "Para que dé el MISMO resultado midas de ida o de vuelta entre los dos puntos",
+        "Para que dé el mismo resultado midas de ida o de vuelta entre los dos puntos",
         "Para poder usarlo con la oferta"
       ],
       "correcta": 2,
@@ -64,7 +64,7 @@
         "Cambia en cada punto, como en la demanda",
         "Vale 2, que es la pendiente",
         "Es inelástica en todos sus puntos",
-        "UNITARIA: vale 1 en todos sus puntos"
+        "Unitaria: vale 1 en todos sus puntos"
       ],
       "correcta": 3,
       "explicacion": "Es = pendiente × P/Q = 2 × P/(2P) = 1, y la P se cancela sea cual sea. Es la única curva donde la elasticidad no se mueve en todo el recorrido."
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "Ahora dos ofertas que NO nacen del origen: una es Q = 20 + 3P (hay cantidad ofrecida aun con precio cero) y otra es Q = 2P − 10 (necesita un precio mínimo para arrancar).\n\n¿Cómo son?",
       "opciones": [
-        "La primera INELÁSTICA (nace del eje Q) y la segunda ELÁSTICA (nace del eje P)",
+        "La primera inelástica (nace del eje Q) y la segunda elástica (nace del eje P)",
         "Las dos inelásticas",
         "Las dos elásticas",
         "La primera elástica y la segunda inelástica"
@@ -129,7 +129,7 @@
         "Sube, porque comprará más paquetes",
         "No cambia, el gasto siempre es el mismo",
         "No se puede saber sin conocer el ingreso de Diego",
-        "BAJA: con |Ep| menor que 1 el tramo es inelástico, así que la cantidad casi no reacciona"
+        "Baja: con |Ep| menor que 1 el tramo es inelástico, así que la cantidad casi no reacciona"
       ],
       "correcta": 3,
       "explicacion": "En un tramo inelástico la cantidad se mueve menos que el precio, así que manda el precio: si baja, el gasto baja. Y como gasto del consumidor es lo mismo que ingreso del vendedor, a la marca no le convendría rematar."

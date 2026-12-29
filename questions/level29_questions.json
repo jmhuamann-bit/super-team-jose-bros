@@ -11,7 +11,7 @@
       "opciones": [
         "I es perfectamente sustitutos, II perfectamente complementarios y III típico: el orden lo marca cuántos factores pide cada receta",
         "I es típico, II perfectamente complementarios y III perfectamente sustitutos, porque una Cobb-Douglas con exponentes siempre es atípica",
-        "I es perfectamente complementarios, II perfectamente sustitutos y III típico: manda el «CON» contra el «O»",
+        "I es perfectamente complementarios, II perfectamente sustitutos y III típico: manda el «con» contra el «O»",
         "Los tres son atípicos, porque los tres dicen exactamente cómo se combinan los dos factores para sacar una unidad de producto"
       ],
       "correcta": 2,
@@ -24,7 +24,7 @@
       "opciones": [
         "Q = min(3L; 7,5K), porque en las 5 horas salen 30 cajas con 10 clasificadoras y 4 carros",
         "Q = min(L/3; 2K/15), dividiendo las 30 cajas de la jornada entre las clasificadoras y los carros",
-        "Q = min(0,6L; 1,5K), que son las 6 cajas de UNA hora repartidas entre los dos factores",
+        "Q = min(0,6L; 1,5K), que son las 6 cajas de una hora repartidas entre los dos factores",
         "Q = min(L/10; K/4), poniendo abajo lo que pide cada factor, sin convertir a cajas por jornada"
       ],
       "correcta": 0,
@@ -114,7 +114,7 @@
       "enunciado": "Claudia le dice a Malena: «cuando la TTS de capital por trabajo supera a la ratio w/r, el productor solo puede minimizar costos usando exclusivamente CAPITAL».\n\nEn la fábrica que miran, la TTS es constante e igual a 2, con w = 4 y r = 5. ¿Tiene razón?",
       "opciones": [
         "Sí: con TTS = 2 por encima de w/r = 0,8, el capital es el factor que rinde más por sol",
-        "No: con TTS = 2 mayor que w/r = 0,8 conviene usar solo TRABAJO, que es justo lo contrario",
+        "No: con TTS = 2 mayor que w/r = 0,8 conviene usar solo trabajo, que es justo lo contrario",
         "No, pero porque con una TTS constante nunca se minimiza y hay que mezclar los dos",
         "Depende: habría que saber antes cuánto produce la fábrica para poder comparar las ratios"
       ],

@@ -22,7 +22,7 @@
       "nivel": "comprension",
       "enunciado": "Un consumidor de zapatos pasa de la canasta (2 izquierdos, 2 derechos) a la canasta (20 izquierdos, 3 derechos).\n\n¿Qué le pasó a su utilidad?",
       "opciones": [
-        "Subió de 2 a 3 y ahí se quedó: en complementarios la utilidad solo crece añadiendo A LOS DOS bienes, y los 17 izquierdos de más no lo movieron de curva",
+        "Subió de 2 a 3 y ahí se quedó: en complementarios la utilidad solo crece añadiendo A los dos bienes, y los 17 izquierdos de más no lo movieron de curva",
         "Subió a 20, porque ahora tiene muchos más zapatos",
         "Subió a 23, sumando los dos bienes",
         "Bajó, porque se desbalanceó la canasta"
@@ -37,7 +37,7 @@
       "opciones": [
         "Cero en los dos tramos, porque la curva no sube",
         "Uno en los dos tramos, porque los bienes van en proporción fija",
-        "CERO en el tramo horizontal e INFINITO en el tramo vertical",
+        "Cero en el tramo horizontal e infinito en el tramo vertical",
         "Infinito en el horizontal y cero en el vertical"
       ],
       "correcta": 2,
@@ -51,7 +51,7 @@
         "Sí, siempre funciona: es la condición de maximización de todo el curso",
         "Sí, pero solo si los precios son iguales",
         "Sí, usando la TMgS del tramo horizontal",
-        "NO: la curva es una esquina, así que no hay tangencia. El óptimo sale de la relación de complementariedad más la restricción"
+        "No: la curva es una esquina, así que no hay tangencia. El óptimo sale de la relación de complementariedad más la restricción"
       ],
       "correcta": 3,
       "explicacion": "La tangencia necesita una curva suave. Acá la curva quiebra en la esquina y no hay una sola pendiente, así que la condición de maximización de siempre no aplica."
@@ -113,7 +113,7 @@
       "nivel": "comprension",
       "enunciado": "Ahora el segundo caso: bienes PERFECTAMENTE SUSTITUTOS, que hacen exactamente lo mismo.\n\n¿Cómo es su curva de indiferencia y cómo es su TMgS?",
       "opciones": [
-        "Es una RECTA de pendiente CONSTANTE, y la TMgS es una constante, no una expresión en variables",
+        "Es una recta de pendiente constante, y la TMgS es una constante, no una expresión en variables",
         "Es una L con una esquina, igual que en los complementarios",
         "Es una curva convexa normal, y la TMgS disminuye conforme bajas por ella",
         "Es una recta vertical, y la TMgS tiende a infinito"
@@ -127,7 +127,7 @@
       "enunciado": "Te dicen: «para mí es lo mismo comprar 3 unidades de X que 4 unidades de Y», y no te dan las utilidades marginales.\n\nAplicando la PROPIEDAD DEL INFIEL, ¿cuánto valen UMgX y UMgY?",
       "opciones": [
         "UMgX = 3 y UMgY = 4, tal como aparecen en el enunciado",
-        "UMgX = 4 y UMgY = 3, porque los números se CRUZAN",
+        "UMgX = 4 y UMgY = 3, porque los números se cruzan",
         "UMgX = 12 y UMgY = 12, multiplicando ambos",
         "UMgX = 0,75 y UMgY = 1,33, dividiendo uno entre el otro"
       ],
@@ -166,7 +166,7 @@
       "enunciado": "JEFE 1/3. Juan tiene 200 soles para chocolates (eje X) y caramelos (eje Y), que para él son sustitutos perfectos con TMgS constante igual a 3/5. Un chocolate cuesta 6 soles y un caramelo 4 soles.\n\n¿Qué canasta elige?",
       "opciones": [
         "(50, 30), comprando de los dos",
-        "(0, 50), porque la TMgS de 0,6 es MENOR que el ratio de precios 6/4 = 1,5, así que gana Y: 200 entre 4",
+        "(0, 50), porque la TMgS de 0,6 es menor que el ratio de precios 6/4 = 1,5, así que gana Y: 200 entre 4",
         "(50, 0), porque el chocolate da más utilidad",
         "(0, 33,3), dividiendo 200 entre 6"
       ],
@@ -180,7 +180,7 @@
       "opciones": [
         "La maximización de la utilidad ocurrirá en el eje X",
         "La TMgS disminuye conforme bajamos por la curva de indiferencia",
-        "La TMgS es CERO, y como solo Y le da felicidad, maximiza gastando todo en Y",
+        "La TMgS es cero, y como solo Y le da felicidad, maximiza gastando todo en Y",
         "La maximización ocurre en cualquier punto de la curva de indiferencia"
       ],
       "correcta": 2,
@@ -194,7 +194,7 @@
         "La tasa marginal de sustitución es cero",
         "X es un bien inferior",
         "El consumidor maximiza consumiendo solo el bien del eje horizontal, y nada más que eso",
-        "MÁS DE UNA es verdadera: maximiza consumiendo solo el bien del eje horizontal Y además su TMgS tiende a infinito"
+        "Más de una es verdadera: maximiza consumiendo solo el bien del eje horizontal Y además su TMgS tiende a infinito"
       ],
       "correcta": 3,
       "explicacion": "Con curvas verticales solo X da utilidad: por eso gasta todo en X y la TMgS, que es UMgX sobre una UMgY de cero, tiende a infinito. Las dos cosas son ciertas a la vez."

@@ -22,8 +22,8 @@
       "nivel": "reconocimiento",
       "enunciado": "La ecuación de un mercado es simplemente P = 15.\n\n¿Cómo se ve en el gráfico y cuánto vale su pendiente?",
       "opciones": [
-        "Una recta HORIZONTAL a la altura 15, con pendiente m = 0",
-        "Una recta VERTICAL en q = 15, con pendiente infinita",
+        "Una recta horizontal a la altura 15, con pendiente m = 0",
+        "Una recta vertical en q = 15, con pendiente infinita",
         "Una recta con pendiente −15",
         "No se puede graficar: le falta la q"
       ],
@@ -38,7 +38,7 @@
         "Horizontal a la altura 8, con m = 0",
         "Una recta que pasa por el origen",
         "Una recta con pendiente 8",
-        "VERTICAL en q = 8, con pendiente infinita (m = ∞)"
+        "Vertical en q = 8, con pendiente infinita (m = ∞)"
       ],
       "correcta": 3,
       "explicacion": "Solo depende de Q, así que nace del eje q y sale parada: vertical en q = 8. La cantidad es 8 cueste lo que cueste (P = 1, 5 o 100). Mientras más parada la recta, más pendiente: acá, infinita."
@@ -49,7 +49,7 @@
       "enunciado": "Oferta: p = 2q + 5 · Demanda atípica: p = 2.\n\nIguala las dos y decide qué pasa con este mercado.",
       "opciones": [
         "El equilibrio es q = 1,5 con P = 2",
-        "Da q = −1,5: una cantidad negativa, así que NO hay mercado",
+        "Da q = −1,5: una cantidad negativa, así que no hay mercado",
         "El equilibrio es q = 3,5 con P = 2",
         "Hay exceso de demanda"
       ],
@@ -64,7 +64,7 @@
         "Cambian la cantidad y el precio",
         "Cambia solo la cantidad; el precio se queda en 3",
         "No cambia nada",
-        "Cambia SOLO el precio: la cantidad sigue clavada en q = 1"
+        "Cambia solo el precio: la cantidad sigue clavada en q = 1"
       ],
       "correcta": 3,
       "explicacion": "El equilibrio inicial es P = −2(1) + 5 = 3. Como la oferta está parada en q = 1, por más que la demanda se desplace la cantidad no se mueve: lo único que sube es el precio."
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "CASOS AVANZADOS. Un compañero dice: «Q = 20/P no puede ser una demanda porque no es una recta».\n\n¿Tiene razón?",
       "opciones": [
-        "No: si P sube, Q baja, así que cumple la ley de la demanda y SÍ es una demanda (no lineal)",
+        "No: si P sube, Q baja, así que cumple la ley de la demanda y sí es una demanda (no lineal)",
         "Sí: toda demanda tiene que ser una recta con pendiente negativa",
         "No, porque en realidad es una oferta",
         "Sí, porque una ecuación así no se puede graficar"
@@ -116,7 +116,7 @@
         "Verdadera: toda demanda es una recta de pendiente negativa",
         "Verdadera, porque una demanda solo puede depender de su propio precio",
         "Incierta: falta saber el valor de la renta",
-        "FALSA: una demanda puede ser no lineal y depender de más variables; lo que importa es la relación inversa entre el precio del bien y su cantidad"
+        "Falsa: una demanda puede ser no lineal y depender de más variables; lo que importa es la relación inversa entre el precio del bien y su cantidad"
       ],
       "correcta": 3,
       "explicacion": "Kit se equivoca dos veces. Primero, una demanda no tiene que ser lineal (Q = 20/P también lo es). Segundo, la Q puede depender de la renta y del precio de otros bienes: es una demanda completa. Lo único que la define es que, ceteris paribus, si sube el precio del escudo baja la cantidad demandada de escudos."
@@ -126,7 +126,7 @@
       "nivel": "aplicacion",
       "enunciado": "JEFE 3/3 — PREGUNTA DE EXAMEN 2024-I.\n\nEl profesor Tyrion tiene una oferta de tronos NO lineal (una parábola). De la demanda solo sabe que su elasticidad precio es INFINITA en todos sus puntos, y que el mercado está en equilibrio en 62 tronos.\n\n¿Qué forma tiene esa demanda y cómo se halla el precio de equilibrio?",
       "opciones": [
-        "Es una demanda atípica HORIZONTAL (P = constante); el precio de equilibrio sale reemplazando q = 62 en la oferta",
+        "Es una demanda atípica horizontal (P = constante); el precio de equilibrio sale reemplazando q = 62 en la oferta",
         "Es una demanda vertical (q = constante) y el precio no se puede hallar",
         "Es una recta de pendiente negativa; hay que igualar oferta con demanda",
         "No hay equilibrio, porque la oferta no es lineal"

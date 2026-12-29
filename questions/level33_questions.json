@@ -50,7 +50,7 @@
       "opciones": [
         "Se usa el término de mayor grado, que es el que manda si no es recta",
         "Se saca igual la pendiente entre los dos extremos de la función, que da el mismo número",
-        "El problema te lo tiene que DAR: si no es lineal, el CMg pide derivadas",
+        "El problema te lo tiene que dar: si no es lineal, el CMg pide derivadas",
         "Se divide el costo total entre Q, porque ahí el marginal y el medio terminan siendo iguales"
       ],
       "correcta": 2,
@@ -64,7 +64,7 @@
         "La típica es lineal y la atípica es curva: atípica quiere decir que no sale una recta",
         "La típica tiene costo fijo y la atípica no, porque todos sus costos varían con la producción",
         "La típica se saca con la receta y la atípica hay que resolverla con tablas, caso por caso",
-        "La típica tiene CMg creciente o decreciente; la atípica lo tiene CONSTANTE, y sale lineal"
+        "La típica tiene CMg creciente o decreciente; la atípica lo tiene constante, y sale lineal"
       ],
       "correcta": 3,
       "explicacion": "Es el mismo corte que en producción, visto del otro lado. TÍPICA: el costo marginal sube o baja, porque sigue la ley de rendimientos marginales crecientes o decrecientes. ATÍPICA: el costo marginal es CONSTANTE, que es lo que pasa cuando el PMgL es constante. Y ahí la función de costos sale lineal, de la forma CT = aQ + b."
@@ -75,7 +75,7 @@
       "enunciado": "Volvemos a CT = 2Q + 45, que es atípica.\n\n¿Qué forma tienen el CTMe, el CVMe y el CMg cuando se los dibuja juntos?",
       "opciones": [
         "Los tres en U, que es la forma de siempre de las curvas de costos medios y marginal",
-        "El CMg y el CVMe son la MISMA horizontal en 2; y el CTMe cae y se les arrima por arriba",
+        "El CMg y el CVMe son la misma horizontal en 2; y el CTMe cae y se les arrima por arriba",
         "El CMg es horizontal y el CVMe sube, porque cada unidad extra va costando un poco más",
         "El CTMe sube desde el origen y corta al CMg justo en el punto donde el CVMe toca su mínimo"
       ],
@@ -87,7 +87,7 @@
       "nivel": "aplicacion",
       "enunciado": "Un taller tiene factores INDEPENDIENTES: Q = 2L + 4K, con w = 2, r = 1 y K = 4 máquinas.\n\n¿Qué tiene de especial su función de costos?",
       "opciones": [
-        "Sale PARTIDA en dos tramos: hasta Q = 16 cuesta 4 fijo, y recién de ahí sube",
+        "Sale partida en dos tramos: hasta Q = 16 cuesta 4 fijo, y recién de ahí sube",
         "Que no tiene costo fijo, porque las máquinas y los obreros se suman en vez de necesitarse",
         "Que sale igual que cualquier otra: la receta no cambia por cómo se combinen los insumos",
         "Que el costo fijo es 12, que es el número que queda suelto al armar la función de costos"

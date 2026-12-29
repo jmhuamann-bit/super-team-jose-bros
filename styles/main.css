@@ -170,6 +170,8 @@ body{
 .hud-item{background:#100e26;border:2px solid var(--borde);padding:3px 8px;white-space:nowrap}
 .hud-item b{color:var(--amarillo);font-weight:700}
 .hud-item.ancho{flex:1;min-width:120px;color:var(--cyan);border-color:#2a4a63}
+.cronica{background:#141233;border:2px solid var(--borde);padding:10px 12px;margin:10px 0;line-height:1.5}
+.cronica b{color:var(--amarillo)}
 .hud-item.poder{border-color:var(--amarillo);color:var(--amarillo);animation:pulso 1.1s ease-in-out infinite}
 @keyframes pulso{0%,100%{opacity:1}50%{opacity:.55}}
 #btn-salir{margin-left:auto}

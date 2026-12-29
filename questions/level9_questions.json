@@ -11,7 +11,7 @@
       "opciones": [
         "Multiplicas la ecuación entera por 15, tal como te la dieron",
         "Multiplicas solo el 150 por los 15 vendedores",
-        "Despejas la q primero (la forma NORMAL) y recién multiplicas por los 15 vendedores",
+        "Despejas la q primero (la forma normal) y recién multiplicas por los 15 vendedores",
         "Multiplicas solo el 15 que acompaña a la q"
       ],
       "correcta": 2,
@@ -64,7 +64,7 @@
         "El que tiene la pendiente más grande",
         "El que tiene más locales o sucursales",
         "El mismo criterio que en la demanda: el del precio más alto",
-        "El que vende más barato: el de MENOR precio mínimo, o sea el menor intercepto en P"
+        "El que vende más barato: el de menor precio mínimo, o sea el menor intercepto en P"
       ],
       "correcta": 3,
       "explicacion": "Acá se invierte la lógica de la demanda. El comprador entra cuando el precio le alcanza para abajo; el vendedor entra cuando el precio le alcanza para arriba. Por eso en la oferta ordenas los interceptos en P de menor a mayor: el más barato es el primero en zarpar."
@@ -126,7 +126,7 @@
       "nivel": "comprension",
       "enunciado": "JEFE 3/3 — EL PLUS AVANZADO. Ya no hay una sola demanda: te dan VARIAS ofertas y también VARIAS demandas.\n\n¿Qué cambia de la recetita?",
       "opciones": [
-        "Solo el paso de los tramos: para hallar el equilibrio se mezclan los intervalos de la OFERTA con los de la DEMANDA en una sola lista",
+        "Solo el paso de los tramos: para hallar el equilibrio se mezclan los intervalos de la oferta con los de la demanda en una sola lista",
         "Cambia todo, hay que empezar de cero con otro método",
         "No cambia nada, se resuelve exactamente igual que con una sola demanda",
         "Hay que multiplicar los precios de los dos lados antes de igualar"

@@ -9,7 +9,7 @@
       "nivel": "comprension",
       "enunciado": "La función típica de largo plazo es la COBB-DOUGLAS, Q = A·K^α·L^β, que el apunte llama «la madre de Eco 1 y Eco 2». Te dan Q = 20·K^0,6·L^0,1.\n\n¿Qué significan esos números?",
       "opciones": [
-        "El exponente de cada factor es su PARTICIPACIÓN en la producción (en %) y a la vez su ELASTICIDAD (en decimales): K aporta 60% con elasticidad 0,6 y L aporta 10% con elasticidad 0,1. El 20 es la tecnología A",
+        "El exponente de cada factor es su participación en la producción (en %) y a la vez su elasticidad (en decimales): K aporta 60% con elasticidad 0,6 y L aporta 10% con elasticidad 0,1. El 20 es la tecnología A",
         "El 20 es la producción máxima, y los exponentes son los precios relativos de cada factor",
         "Los exponentes son la cantidad de unidades de cada factor, y el 20 es el costo total",
         "Los exponentes son la productividad marginal de cada factor, y el 20 es el número de trabajadores"
@@ -24,7 +24,7 @@
       "opciones": [
         "Las tres tienen retornos constantes: el tipo lo define la tecnología A, que es distinta en cada una",
         "Decreciente la primera, creciente la segunda y constante la tercera, mirando el exponente más grande de cada una",
-        "Suma 1,4 → CRECIENTE: si subes K y L 100%, Q sube MÁS de 100%. Suma 1 → CONSTANTE: Q sube exactamente 100%. Suma 0,5 → DECRECIENTE: Q sube MENOS de 100%",
+        "Suma 1,4 → creciente: si subes K y L 100%, Q sube más de 100%. Suma 1 → constante: Q sube exactamente 100%. Suma 0,5 → decreciente: Q sube menos de 100%",
         "No se puede saber sin conocer los valores concretos de K y L"
       ],
       "correcta": 2,
@@ -36,7 +36,7 @@
       "enunciado": "En el largo plazo el productor repite la historia del consumidor, pero con otros nombres. Lo que el consumidor tenía como curva de indiferencia, el productor lo tiene como ISOCUANTA, y la pendiente de esa curva es la TTS (tasa técnica de sustitución), que vale PMgL/PMgK.\n\nSi te dicen que la TTS es 3/2, ¿cómo se lee?",
       "opciones": [
         "Estoy dispuesto a ceder 3/2 de producción para contratar una unidad más de trabajo",
-        "Estoy dispuesto a DEJAR 3/2 de capital para CONTRATAR una unidad adicional de trabajo, y así quedarme sobre la misma isocuanta",
+        "Estoy dispuesto a dejar 3/2 de capital para contratar una unidad adicional de trabajo, y así quedarme sobre la misma isocuanta",
         "Por cada sol que gasto en trabajo obtengo 3/2 soles de capital",
         "El precio del capital es 3/2 veces el precio del trabajo"
       ],
@@ -61,7 +61,7 @@
       "nivel": "aplicacion",
       "enunciado": "La condición de optimización une lo que QUIERO con lo que PUEDO: TTS = ratio de precios, que se usa más en la forma PMgL/w = PMgK/r.\n\nUna empresa tiene PMgL = 3, PMgK = 3, w = 1 y r = 2. ¿Está optimizando, y qué debería hacer?",
       "opciones": [
-        "No está optimizando: PMgL/w = 3 y PMgK/r = 1,5, así que conviene contratar MÁS trabajo y menos capital, porque el trabajo da más productividad por sol gastado",
+        "No está optimizando: PMgL/w = 3 y PMgK/r = 1,5, así que conviene contratar más trabajo y menos capital, porque el trabajo da más productividad por sol gastado",
         "Sí está optimizando, porque las dos productividades marginales son iguales (3 y 3)",
         "No está optimizando: como el capital es más caro, hay que alquilar más capital para aprovecharlo mejor",
         "No se puede saber: falta el costo total de la empresa"
@@ -76,7 +76,7 @@
       "opciones": [
         "En que el 2do usa la TTS y el 3ro usa el ratio de precios al revés",
         "En nada: son el mismo problema con distinto nombre",
-        "En DÓNDE se reemplaza la relación despejada. Si te dan el COSTO TOTAL y pides maximizar producción, se reemplaza en el ISOCOSTO. Si te dan la PRODUCCIÓN y pides minimizar costos, se reemplaza en la ISOCUANTA",
+        "En dónde se reemplaza la relación despejada. Si te dan el costo total y pides maximizar producción, se reemplaza en el isocosto. Si te dan la producción y pides minimizar costos, se reemplaza en la isocuanta",
         "En que para minimizar costos hay que usar el producto medio en vez del marginal"
       ],
       "correcta": 2,
@@ -113,7 +113,7 @@
       "nivel": "comprension",
       "enunciado": "Claudia le dice a Malena: «cuando la TTS de capital por trabajo supera al ratio de precios w/r, el productor solo puede maximizar producción si usa MÁS capital y MENOS trabajo». Y en otro examen, un gerente ve que PMgL/PMgK es mayor que w/r y concluye exactamente lo mismo.\n\n¿Qué hay de cierto?",
       "opciones": [
-        "Los dos se equivocan, y por el mismo motivo: si la TTS supera al ratio de precios, entonces PMgL/w > PMgK/r, o sea que el TRABAJO está dando más productividad por sol gastado. Lo que corresponde es contratar más trabajo y menos capital",
+        "Los dos se equivocan, y por el mismo motivo: si la TTS supera al ratio de precios, entonces PMgL/w > PMgK/r, o sea que el trabajo está dando más productividad por sol gastado. Lo que corresponde es contratar más trabajo y menos capital",
         "Los dos tienen razón: cuando la TTS es alta, el capital se vuelve el factor más rentable",
         "Claudia tiene razón y el gerente no, porque ella habla de la TTS y él del ratio de productividades marginales",
         "No se puede opinar sin conocer la función de producción exacta ni el presupuesto"

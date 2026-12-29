@@ -22,7 +22,7 @@
       "nivel": "comprension",
       "enunciado": "En el apunte, Homero consigue una «hamaca» que lo clona para tener trabajadores, y de ahí sale la pregunta de examen: «¿hay un trabajador más capacitado que otro?». Aparte, un compañero afirma que el capital (K) de la pastelería es la plata que Homero juntó.\n\n¿Qué hay de cierto en esas dos cosas?",
       "opciones": [
-        "Ninguna de las dos: el capital NO es dinero sino las MÁQUINAS, y como los insumos son homogéneos ningún trabajador está más capacitado que otro",
+        "Ninguna de las dos: el capital no es dinero sino las máquinas, y como los insumos son homogéneos ningún trabajador está más capacitado que otro",
         "Las dos son ciertas: el capital es el dinero invertido y los clones sí se diferencian por la experiencia que va juntando cada uno",
         "El capital sí es el dinero, pero es cierto que todos los trabajadores son iguales",
         "El capital son las máquinas, pero sí hay trabajadores más capacitados que otros: por eso en la vida real se les paga distinto"
@@ -36,7 +36,7 @@
       "enunciado": "La pastelería de Homero funciona con 2 hornos que le donó su padre y con la cantidad de panaderos que él decida contratar. Durante toda la clase los hornos se quedan en 2.\n\n¿Por qué eso es un análisis de CORTO plazo y no de largo plazo?",
       "opciones": [
         "Porque el análisis dura pocos meses: el corto plazo es un asunto de tiempo en el calendario",
-        "Porque en el corto plazo al menos un insumo es FIJO: acá el capital (los 2 hornos) está fijo y solo el trabajo es variable",
+        "Porque en el corto plazo al menos un insumo es fijo: acá el capital (los 2 hornos) está fijo y solo el trabajo es variable",
         "Porque solo hay dos hornos: con tres o más máquinas el análisis ya pasaría a ser de largo plazo",
         "Porque todavía no se conocen los costos; cuando se conozcan el análisis pasa a ser de largo plazo"
       ],
@@ -51,7 +51,7 @@
         "En L = 7, con PMgL = 5: es el punto donde la producción se vuelve máxima",
         "En L = 8, con PMgL = 0: ese es el punto de inflexión de la curva",
         "En L = 3, con PMgL = 15: es el punto E, donde el PMgL corta al PMeL",
-        "En L = 4, con PMgL = 20: ese es el PUNTO DE INFLEXIÓN de la función de producción"
+        "En L = 4, con PMgL = 20: ese es el punto de inflexión de la función de producción"
       ],
       "correcta": 3,
       "explicacion": "Los PMgL salen 5, 10, 15, 20, 15, 10, 5, 0, −5, −10: el techo es 20 en L = 4. Ahí está el punto de inflexión: antes la curva es convexa y desde ahí se vuelve cóncava."
@@ -76,7 +76,7 @@
       "opciones": [
         "En L = 10, con Q = 110: ahí el PMeL ya bajó a 11 y de ahí en adelante sigue cayendo",
         "En L = 9, con PMgL = 4: ahí el aporte de cada trabajador ya es tan chico que conviene parar",
-        "En L = 11, donde el PMgL llega a 0 y la producción toca su máximo de 110; desde L = 12 el PMgL es negativo y la producción TOTAL empieza a caer",
+        "En L = 11, donde el PMgL llega a 0 y la producción toca su máximo de 110; desde L = 12 el PMgL es negativo y la producción total empieza a caer",
         "En L = 13, donde la producción vuelve a 104: el tercer tramo arranca solo cuando Q baja al nivel que tenía en el punto E"
       ],
       "correcta": 2,
@@ -87,7 +87,7 @@
       "nivel": "comprension",
       "enunciado": "Ya tienes los tres tramos de la función de producción a corto plazo: el primero va de 0 al punto E, el segundo de E a B, y el tercero de B en adelante.\n\n¿En qué tramo conviene producir, y se puede decir en qué punto exacto?",
       "opciones": [
-        "En el SEGUNDO tramo, porque ahí la producción es eficiente; pero el punto exacto no se puede saber todavía, porque eso depende de los COSTOS",
+        "En el segundo tramo, porque ahí la producción es eficiente; pero el punto exacto no se puede saber todavía, porque eso depende de los costos",
         "En el segundo tramo, y el punto exacto es siempre el B, porque ahí la producción llega a su máximo",
         "En el primer tramo, porque es el único donde el producto marginal todavía está creciendo",
         "En el tercer tramo, porque es el que tiene más trabajadores y por eso también más producción"
@@ -103,7 +103,7 @@
         "Porque en el primer tramo la producción total ya está cayendo",
         "Porque en el primer tramo el PMgL es negativo, así que cada trabajador adicional le resta producción a la empresa",
         "Porque en el primer tramo el PMeL va por encima del PMgL y entonces los sueldos salen demasiado caros",
-        "Por dos motivos: como el PMgL todavía es mayor que el PMeL, aún hay incentivos para seguir contratando; y porque se está SUBUTILIZANDO el capital, o sea los hornos no trabajan a su máxima capacidad"
+        "Por dos motivos: como el PMgL todavía es mayor que el PMeL, aún hay incentivos para seguir contratando; y porque se está subutilizando el capital, o sea los hornos no trabajan a su máxima capacidad"
       ],
       "correcta": 3,
       "explicacion": "Los dos motivos del apunte: PMgL > PMeL significa que todavía conviene crecer, y las máquinas están a medio uso. Quedarse ahí es dejar los hornos prendidos a media carga."
@@ -114,7 +114,7 @@
       "enunciado": "Daenerys sostiene que la ley de los rendimientos marginales decrecientes aparece porque, al aumentar L, cambia la «calidad» del trabajo: primero se contrata al trabajador más calificado, después al segundo más calificado, y así hasta llegar al menos calificado.\n\n¿Es correcto ese sustento?",
       "opciones": [
         "Sí: justamente por eso el PMgL va cayendo, porque cada trabajador nuevo rinde menos que el anterior",
-        "No: los insumos son HOMOGÉNEOS, así que todos los trabajadores son igual de capacitados. El PMgL cae porque el capital está FIJO y a cada trabajador nuevo le toca menos máquina",
+        "No: los insumos son homogéneos, así que todos los trabajadores son igual de capacitados. El PMgL cae porque el capital está fijo y a cada trabajador nuevo le toca menos máquina",
         "No, porque la ley de rendimientos decrecientes solo se cumple en el largo plazo, cuando ya se pueden cambiar las máquinas",
         "Sí en el fondo, aunque el orden está al revés: en la práctica se contrata primero al menos calificado"
       ],
@@ -128,7 +128,7 @@
       "opciones": [
         "PMgL y PMeL, porque el trabajo siempre es el factor variable; el PMeL con 5 picos es 650/10 = 65",
         "PMgK y PMeK, pero el medio se divide entre los agricultores: PMeK = 650/10 = 65",
-        "PMgK y PMeK, porque acá el factor FIJO es el trabajo y el variable es el capital; el PMeK con 5 picos es 650/5 = 130",
+        "PMgK y PMeK, porque acá el factor fijo es el trabajo y el variable es el capital; el PMeK con 5 picos es 650/5 = 130",
         "No se puede calcular nada: para hallar productos marginales y medios el factor variable tiene que ser el trabajo"
       ],
       "correcta": 2,
@@ -154,8 +154,8 @@
       "opciones": [
         "La función de producción se desplaza hacia arriba, pero el PMeL y el PMgL no se mueven: siguen dependiendo solo de L",
         "No se mueve nada: con hornos nuevos el análisis ya sería de largo plazo, así que hay que descartarlo",
-        "La función de producción se desplaza hacia arriba, y el PMeL y el PMgL se desplazan hacia ABAJO, porque ahora hace falta menos trabajo",
-        "Las tres se desplazan hacia ARRIBA: la función de producción de corto plazo, el PMeL y el PMgL"
+        "La función de producción se desplaza hacia arriba, y el PMeL y el PMgL se desplazan hacia abajo, porque ahora hace falta menos trabajo",
+        "Las tres se desplazan hacia arriba: la función de producción de corto plazo, el PMeL y el PMgL"
       ],
       "correcta": 3,
       "explicacion": "Más o mejor capital levanta la FP de corto plazo, y con ella el PMeL y el PMgL. Si las máquinas se estropean o quedan atrasadas, las tres se desplazan hacia abajo."
@@ -166,7 +166,7 @@
       "enunciado": "Ulam SAC exporta paltas. Jorge Luis quiere llevar la producción promedio por trabajador a su máximo para garantizar la producción máxima; Richard dice que hay que fijar el nivel de trabajadores donde el producto marginal iguale al producto medio. Hoy la empresa está en Q = 24 y L = 301:\n\nProducción en miles (Q) según trabajadores (L): 300→22 · 301→24 · 302→26 · 303→30\n\n¿En qué etapa de producción está la empresa, y conviene algún nivel de la tabla?",
       "opciones": [
         "Está en el segundo tramo, porque el PMgL (2) ya viene cayendo; conviene quedarse justo en L = 301",
-        "Está en el PRIMER tramo: PMgL = 24 − 22 = 2 es mayor que PMeL = 24/301 ≈ 0,08. No conviene ningún nivel de la tabla y hay que analizar más allá de 303 trabajadores",
+        "Está en el primer tramo: PMgL = 24 − 22 = 2 es mayor que PMeL = 24/301 ≈ 0,08. No conviene ningún nivel de la tabla y hay que analizar más allá de 303 trabajadores",
         "Está en el tercer tramo, porque con 301 trabajadores para tan poca palta el PMgL ya tiene que ser negativo",
         "Está exactamente en el punto E, porque es ahí donde el PMgL y el PMeL se cruzan; conviene producir justo en L = 301"
       ],
@@ -178,7 +178,7 @@
       "nivel": "aplicacion",
       "enunciado": "En su última entrevista, el que sería su jefe le deja a Annie elegir el sueldo: puede ganar lo equivalente al producto marginal de su trabajo, o lo equivalente a su producto medio. La empresa tiene una función de producción típica de corto plazo y, como toda empresa bien manejada, produce en el tramo que le conviene.\n\n¿Qué le conviene pedir a Annie?",
       "opciones": [
-        "El producto MEDIO, porque la empresa produce en el segundo tramo y ahí el PMeL va siempre por encima del PMgL",
+        "El producto medio, porque la empresa produce en el segundo tramo y ahí el PMeL va siempre por encima del PMgL",
         "El producto marginal, porque el marginal mide lo que ella aporta de verdad y siempre es mayor que el medio",
         "Le da lo mismo: en una función típica el PMgL y el PMeL son iguales en todo el segundo tramo",
         "El producto marginal, porque el medio se reparte entre todos los trabajadores y a ella le tocaría solo una fracción"
@@ -193,7 +193,7 @@
       "opciones": [
         "Rafael, porque la convexidad es justamente crecer a una tasa decreciente",
         "Eduardo, porque antes del punto de inflexión el PMgL ya está cayendo y eso dibuja una curva cóncava",
-        "NINGUNO de los dos: antes del punto de inflexión la curva es convexa porque la producción crece a tasa CRECIENTE, con el PMgL subiendo; recién después del punto de inflexión se vuelve cóncava y el PMgL empieza a caer",
+        "Ninguno de los dos: antes del punto de inflexión la curva es convexa porque la producción crece a tasa creciente, con el PMgL subiendo; recién después del punto de inflexión se vuelve cóncava y el PMgL empieza a caer",
         "Los dos a medias: la forma la acierta Eduardo y la definición de convexidad la acierta Rafael"
       ],
       "correcta": 2,

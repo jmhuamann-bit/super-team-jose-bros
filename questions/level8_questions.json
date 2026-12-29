@@ -11,7 +11,7 @@
       "opciones": [
         "La mayúscula es la oferta y la minúscula la demanda",
         "La mayúscula lleva decimales y la minúscula no",
-        "La Q mayúscula es la cantidad del MERCADO; la q minúscula, la cantidad INDIVIDUAL",
+        "La Q mayúscula es la cantidad del mercado; la q minúscula, la cantidad individual",
         "Son lo mismo, solo cambia el estilo"
       ],
       "correcta": 2,
@@ -22,7 +22,7 @@
       "nivel": "reconocimiento",
       "enunciado": "SEGUNDA REGLA DE ORO: «jamás multipliques precios, inflarás la economía».\n\n¿Qué forma de la ecuación se multiplica por el número de consumidores?",
       "opciones": [
-        "La forma NORMAL, con la q despejada",
+        "La forma normal, con la q despejada",
         "La forma inversa, con la p despejada",
         "Cualquiera de las dos, da el mismo resultado",
         "Ninguna: se multiplica el intercepto solamente"
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "DEMANDA PARTIDA. Cuando hay grupos con demandas DISTINTAS, la demanda de mercado sale por tramos.\n\n¿Por qué?",
       "opciones": [
-        "Porque cada grupo entra al mercado a un PRECIO distinto, así que a precios altos no todos están comprando",
+        "Porque cada grupo entra al mercado a un precio distinto, así que a precios altos no todos están comprando",
         "Porque las pendientes se anulan entre sí",
         "Porque hay que graficar cada grupo por separado",
         "Porque los precios se suman por tramos"
@@ -126,7 +126,7 @@
       "nivel": "aplicacion",
       "enunciado": "JEFE 3/3 — POKEMERCADO 2016-II. Tres grupos:\nValor P = 240 − 2Q · Instinto Q = 150 − ½P · Sabiduría Q = 80 − ⅓P\n\n¿Cuál grupo entra PRIMERO al mercado, o sea el que aguanta el precio más alto?",
       "opciones": [
-        "INSTINTO, que compra hasta P = 300; los otros dos recién entran en P = 240",
+        "Instinto, que compra hasta P = 300; los otros dos recién entran en P = 240",
         "Valor, porque su ecuación empieza en 240",
         "Sabiduría, porque tiene la pendiente más suave",
         "Los tres entran al mismo tiempo"

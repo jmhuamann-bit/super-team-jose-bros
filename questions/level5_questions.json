@@ -38,7 +38,7 @@
         "Las dos se calculan igual, solo cambia el nombre",
         "m = ΔQ/ΔP y se usa en la ecuación inversa",
         "m es siempre positiva y n siempre negativa",
-        "m = ΔP/ΔQ va en la ecuación INVERSA; n = ΔQ/ΔP va en la NORMAL"
+        "m = ΔP/ΔQ va en la ecuación inversa; n = ΔQ/ΔP va en la normal"
       ],
       "correcta": 3,
       "explicacion": "La inversa tiene la P despejada, así que su pendiente es m = ΔP/ΔQ. La normal tiene la Q despejada, así que usa n = ΔQ/ΔP. Son una el recíproco de la otra: si las confundes, el número te sale volteado."
@@ -49,7 +49,7 @@
       "enunciado": "PROBLEMA DE SOFTWARES. Te dicen: «cuando el precio es igual o supera los 1 340 soles, no habrá consumidores que deseen adquirir softwares».\n\n¿Qué punto te están regalando?",
       "opciones": [
         "El punto (1 340 ; 0): a ese precio se venden 1 340 unidades",
-        "El intercepto en P: el punto (0 ; 1 340), porque ahí la cantidad demandada es CERO",
+        "El intercepto en P: el punto (0 ; 1 340), porque ahí la cantidad demandada es cero",
         "La pendiente de la demanda",
         "El punto de equilibrio del mercado"
       ],
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "AHORA LA OFERTA. Parodi «no ofrece carne de pollo a un precio menor de 25 soles».\n\n¿Qué significa eso y por qué?",
       "opciones": [
-        "Es el intercepto en P de la oferta: en P = 25 la cantidad ofertada es 0, porque recién ahí empieza a cubrir COSTOS",
+        "Es el intercepto en P de la oferta: en P = 25 la cantidad ofertada es 0, porque recién ahí empieza a cubrir costos",
         "Que en P = 25 vende su cantidad máxima",
         "Que la oferta parte del origen",
         "Que su pendiente es 25"
@@ -126,7 +126,7 @@
       "nivel": "aplicacion",
       "enunciado": "JEFE 3/3 — Te cae una demanda con muchas letras:\n\nQ = −3P + 0,5M + 2X − 0,6R + 20\n\ndonde M es el ingreso. ¿Qué relación tiene la Q con M, y qué haces con las demás letras?",
       "opciones": [
-        "Relación DIRECTA con M (entra sumando): si el ingreso sube, la Q sube. A las demás letras les reemplazas el dato que te den y vuelves a una demanda de siempre en P y Q",
+        "Relación directa con M (entra sumando): si el ingreso sube, la Q sube. A las demás letras les reemplazas el dato que te den y vuelves a una demanda de siempre en P y Q",
         "Relación inversa con M, porque toda demanda tiene pendiente negativa",
         "Ninguna relación: solo el precio afecta a la Q",
         "Hay que igualar con la oferta antes de poder decir algo"

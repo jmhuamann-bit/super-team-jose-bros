@@ -22,7 +22,7 @@
       "nivel": "comprension",
       "enunciado": "Pregunta de examen. Dos canastas de consumo dan utilidades totales DISTINTAS.\n\n¿Pueden estar sobre la misma curva de indiferencia?",
       "opciones": [
-        "No: una curva de indiferencia es justamente el conjunto de canastas que dan la MISMA utilidad",
+        "No: una curva de indiferencia es justamente el conjunto de canastas que dan la misma utilidad",
         "Sí, si las dos están sobre la restricción presupuestaria",
         "Sí, siempre que los dos bienes sean sustitutos perfectos",
         "Sí, si la diferencia de utilidad es pequeña"
@@ -51,7 +51,7 @@
         "Sí, porque gasta todo su ingreso, que es la condición que importa",
         "No se puede saber sin conocer su función de utilidad",
         "Sí, porque su TMgS de 8 es mayor que el ratio de precios",
-        "NO: su TMgS ahí vale 8 y el ratio de precios es 0,5, así que le conviene comprar más gaseosas y menos jugos"
+        "No: su TMgS ahí vale 8 y el ratio de precios es 0,5, así que le conviene comprar más gaseosas y menos jugos"
       ],
       "correcta": 3,
       "explicacion": "Gastar todo el ingreso es solo una de las dos condiciones. La otra, TMgS = Px/Py, no se cumple: 4(8)/4 = 8 está muy por encima de 2/4 = 0,5."
@@ -88,7 +88,7 @@
       "enunciado": "Chiara compra en el mismo sitio (salchicha X a 3 soles, pan Y a 1 sol) con un ingreso de 40 soles. Sus curvas son típicas con TMgS = (3/2)(Y/X), y actualmente consume 5 salchichas y 25 panes.\n\n¿Qué debería hacer?",
       "opciones": [
         "Nada: su canasta ya es óptima porque gasta los 40 soles completos",
-        "Comprar MÁS salchichas y MENOS panes, porque su TMgS ahí vale 7,5 y el ratio de precios es 3",
+        "Comprar más salchichas y menos panes, porque su TMgS ahí vale 7,5 y el ratio de precios es 3",
         "Comprar más panes y menos salchichas, porque el pan es más barato",
         "Comprar más de los dos bienes a la vez"
       ],
@@ -128,7 +128,7 @@
       "opciones": [
         "Sí, porque la berenjena es el bien que más utilidad marginal le da",
         "No: en realidad le conviene comprar solo zanahorias",
-        "NO: hay un EMPATE, porque 2/5 = 0,4 es igual a 4/10 = 0,4. Consumir solo berenjenas sí es óptimo, pero también lo es cualquier otra canasta de la restricción",
+        "No: hay un empate, porque 2/5 = 0,4 es igual a 4/10 = 0,4. Consumir solo berenjenas sí es óptimo, pero también lo es cualquier otra canasta de la restricción",
         "No se puede saber sin conocer su función de utilidad exacta"
       ],
       "correcta": 2,
@@ -140,7 +140,7 @@
       "enunciado": "Carlos tiene preferencias típicas sobre zanahorias (X) y berenjenas (Y), que cuestan 5 y 10 soles. Ahora que compró muchas zanahorias, está dispuesto a entregar 10 zanahorias a cambio de 2 berenjenas. Él cree que ya está maximizando.\n\n¿Qué le dirías?",
       "opciones": [
         "Que sí está maximizando, porque gasta todo su ingreso",
-        "Que NO: su TMgS es 2/10 = 0,2 y el ratio de precios es 0,5, así que le conviene comprar menos zanahorias y más berenjenas",
+        "Que no: su TMgS es 2/10 = 0,2 y el ratio de precios es 0,5, así que le conviene comprar menos zanahorias y más berenjenas",
         "Que no, y que debe comprar más zanahorias todavía",
         "Que no se puede evaluar sin saber su ingreso exacto"
       ],
@@ -180,7 +180,7 @@
       "opciones": [
         "Vale 2 en las dos, porque esa es su proporción fija",
         "Vale cero en las dos, porque la utilidad no cambió",
-        "En (80, 50) tiende a INFINITO, porque cae en el tramo VERTICAL de la L; y en (90, 40) vale CERO, porque cae en el tramo HORIZONTAL",
+        "En (80, 50) tiende a infinito, porque cae en el tramo vertical de la L; y en (90, 40) vale cero, porque cae en el tramo horizontal",
         "No se puede calcular en ninguna de las dos"
       ],
       "correcta": 2,
@@ -194,7 +194,7 @@
         "Melissa, porque X crece sin que la utilidad cambie",
         "Piero, porque las tres canastas dan la misma utilidad",
         "Los dos a la vez, porque neutrales y complementarios son compatibles",
-        "NINGUNO: son preferencias TÍPICAS, y se nota porque la TMgS cae de 2 entre A y B a 1 entre B y C"
+        "Ninguno: son preferencias típicas, y se nota porque la TMgS cae de 2 entre A y B a 1 entre B y C"
       ],
       "correcta": 3,
       "explicacion": "Si X fuera neutral, Y sería el mismo en las tres, y no lo es (7, 5, 4). Si fueran complementarios, la L exigiría que uno de los dos bienes no se moviera. Acá los dos cambian y la TMgS decrece."

@@ -9,7 +9,7 @@
       "nivel": "reconocimiento",
       "enunciado": "En el análisis de bienestar, la demanda y la oferta tienen cada una otro nombre.\n\n¿Cuáles son?",
       "opciones": [
-        "La demanda es la curva de las MÁXIMAS disposiciones a pagar y la oferta la de las MÍNIMAS disposiciones para vender",
+        "La demanda es la curva de las máximas disposiciones a pagar y la oferta la de las mínimas disposiciones para vender",
         "La demanda es la de las mínimas disposiciones a pagar y la oferta la de las máximas para vender",
         "Las dos son curvas de disposición a pagar, una del comprador y otra del vendedor",
         "No tienen otro nombre: son simplemente la demanda y la oferta"
@@ -23,7 +23,7 @@
       "enunciado": "En el gráfico, el EXCEDENTE DEL CONSUMIDOR cumple tres condiciones.\n\n¿Cuáles son?",
       "opciones": [
         "Encima de la demanda, debajo del precio y hasta la cantidad transada",
-        "DEBAJO de la demanda, ENCIMA del precio pagado y hasta la cantidad transada",
+        "Debajo de la demanda, encima del precio pagado y hasta la cantidad transada",
         "Debajo de la demanda y debajo de la oferta, sin límite de cantidad",
         "Es todo el rectángulo de precio por cantidad"
       ],
@@ -50,7 +50,7 @@
       "opciones": [
         "Sí, siempre hay alguien dispuesto a comprarla",
         "Sí, pero solo si el gobierno interviene",
-        "NO: ahí la máxima disposición a pagar ya quedó por DEBAJO de la mínima disposición para vender, así que nadie gana con esa unidad",
+        "No: ahí la máxima disposición a pagar ya quedó por debajo de la mínima disposición para vender, así que nadie gana con esa unidad",
         "No, porque a esa altura ya se acabó el producto"
       ],
       "correcta": 2,
@@ -62,7 +62,7 @@
       "enunciado": "Sube el precio de la cebada, el principal insumo de la cerveza, y la gente se pasa al pisco: la demanda de pisco se EXPANDE.\n\n¿Cómo se ajusta ese mercado?",
       "opciones": [
         "Se genera sobreproducción, baja el precio, y al final el Pe y la Qe son menores",
-        "Se genera ESCASEZ (Qd > Qs), que se soluciona con un alza de precios: la Qs aumenta y la Qd disminuye hasta el equilibrio final, con Pe y Qe MAYORES",
+        "Se genera escasez (Qd > Qs), que se soluciona con un alza de precios: la Qs aumenta y la Qd disminuye hasta el equilibrio final, con Pe y Qe mayores",
         "No pasa nada: la cerveza y el pisco son bienes independientes",
         "Se genera escasez pero el precio baja hasta llegar al equilibrio"
       ],
@@ -76,7 +76,7 @@
       "opciones": [
         "Escasez, sube el precio, y el Pe y la Qe terminan mayores",
         "Escasez, baja el precio, y el Pe termina menor y la Qe mayor",
-        "SOBREPRODUCCIÓN (Qs > Qd), baja el precio, y al final el Pe es MENOR y la Qe MAYOR",
+        "Sobreproducción (Qs > Qd), baja el precio, y al final el Pe es menor y la Qe mayor",
         "Sobreproducción, baja el precio, y al final el Pe y la Qe son los dos menores"
       ],
       "correcta": 2,
@@ -90,7 +90,7 @@
         "La demanda, porque su pendiente es negativa",
         "Los dos igual, porque se cruzan en el mismo punto",
         "No se puede saber sin conocer los motivos de la elasticidad",
-        "LA OFERTA: en el equilibrio (Q = 1, P = 8) su elasticidad es 2 y la de la demanda 4 en valor absoluto"
+        "La oferta: en el equilibrio (Q = 1, P = 8) su elasticidad es 2 y la de la demanda 4 en valor absoluto"
       ],
       "correcta": 3,
       "explicacion": "Igualas 4q + 4 = −2q + 10 y sale Q = 1, P = 8. Pasas cada ecuación a su forma directa: q = 5 − 0,5p y q = 0,25p − 1. Aplicas (Δq/Δp)(p/q): la demanda da −4 y la oferta 2. Las dos son elásticas, pero la oferta lo es menos."
@@ -103,7 +103,7 @@
         "De cuánta plata tenga cada uno en el bolsillo",
         "Del precio que le ponga el vendedor",
         "De la cantidad que haya disponible en el mercado",
-        "De qué tan VALIOSO —o sea inelástico— sea el producto para él: mientras más inelástico, más está dispuesto a pagar"
+        "De qué tan valioso —o sea inelástico— sea el producto para él: mientras más inelástico, más está dispuesto a pagar"
       ],
       "correcta": 3,
       "explicacion": "Es la reflexión de la clase. Un bien de primera necesidad o sin sustitutos es inelástico, y por eso aguanta un precio altísimo. Del otro lado, la mínima disposición para vender sube mientras más costoso y más flexible sea producir cada unidad."
@@ -113,7 +113,7 @@
       "nivel": "comprension",
       "enunciado": "JEFE 2/3. En un mercado la OFERTA es perfectamente ELÁSTICA (una horizontal) y la demanda es típica.\n\n¿Cómo quedan los excedentes?",
       "opciones": [
-        "El excedente del PRODUCTOR es CERO y todo el excedente se lo lleva el consumidor",
+        "El excedente del productor es cero y todo el excedente se lo lleva el consumidor",
         "El excedente del consumidor es cero y todo se lo lleva el productor",
         "Los dos excedentes son cero",
         "Se reparten mitad y mitad"
@@ -129,7 +129,7 @@
         "Subiendo el precio, así los productores ganan más",
         "Bajando el precio, así los consumidores ganan más",
         "No se puede: sin intervención el bienestar siempre se queda igual",
-        "Con EXPANSIONES de la demanda o de la oferta: se transa más cantidad y el excedente total crece"
+        "Con expansiones de la demanda o de la oferta: se transa más cantidad y el excedente total crece"
       ],
       "correcta": 3,
       "explicacion": "En el equilibrio libre ya se hicieron todos los tratos que dejaban ganancia, así que mover solo el precio no crea bienestar nuevo: se lo pasa de un bolsillo al otro. Lo único que agranda la torta es que las curvas se corran a la derecha."

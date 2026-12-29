@@ -10,7 +10,7 @@
       "enunciado": "Un candidato promete: «el kilo de arroz cuesta 5 soles; en mi gobierno solo pagarán 10 céntimos, basta de abusos».\n\n¿Qué pasa en ese mercado?",
       "opciones": [
         "Los consumidores compran barato y todos salen ganando",
-        "Se genera ESCASEZ: a 10 céntimos casi nadie quiere producir y todo el mundo quiere comprar, y el consumidor termina perjudicado",
+        "Se genera escasez: a 10 céntimos casi nadie quiere producir y todo el mundo quiere comprar, y el consumidor termina perjudicado",
         "Se genera abundancia de arroz en las tiendas",
         "No pasa nada: el precio lo termina fijando el mercado igual"
       ],
@@ -24,7 +24,7 @@
       "opciones": [
         "Sí se incumple, porque 5 es menor que 200",
         "Sí se incumple, y además se genera escasez",
-        "NO se incumple, y además el tope no tiene ningún efecto: un precio máximo solo muerde si queda POR DEBAJO del precio de equilibrio",
+        "No se incumple, y además el tope no tiene ningún efecto: un precio máximo solo muerde si queda por debajo del precio de equilibrio",
         "No se puede saber sin conocer las ecuaciones del mercado"
       ],
       "correcta": 2,
@@ -36,7 +36,7 @@
       "enunciado": "Con un precio máximo que sí muerde, la cantidad demandada queda en 9 y la ofrecida en 2.\n\n¿Cuánto se transa realmente?",
       "opciones": [
         "9, porque es lo que la gente quiere llevarse",
-        "2: se transa lo que hay, o sea lo OFRECIDO, que es el lado corto del mercado. La escasez es 9 − 2 = 7",
+        "2: se transa lo que hay, o sea lo ofrecido, que es el lado corto del mercado. La escasez es 9 − 2 = 7",
         "11, sumando las dos cantidades",
         "5,5, el promedio de las dos"
       ],
@@ -61,7 +61,7 @@
       "nivel": "aplicacion",
       "enunciado": "Con esos mismos datos (demanda inversa P = 20 − 2Q) y un gobierno SIN capacidad de supervisión,\n\n¿a qué precio termina vendiéndose el pollo?",
       "opciones": [
-        "A 16 soles: metes la cantidad transada (2) en la DEMANDA y sale el precio del mercado negro",
+        "A 16 soles: metes la cantidad transada (2) en la demanda y sale el precio del mercado negro",
         "A 2 soles, que es el precio máximo que puso el gobierno",
         "A 4 soles, el precio de equilibrio original",
         "A 20 soles, que es el intercepto de la demanda"
@@ -90,7 +90,7 @@
         "No, porque está por encima de la cantidad que se llega a transar",
         "No, porque el gobierno lo prohibió con el tope",
         "Da igual: el bienestar no depende de una sola unidad",
-        "SÍ: el consumidor lo valora en 8 y al productor le cuesta 3,33, así que hay una ganancia de 4,67 que el tope está impidiendo"
+        "Sí: el consumidor lo valora en 8 y al productor le cuesta 3,33, así que hay una ganancia de 4,67 que el tope está impidiendo"
       ],
       "correcta": 3,
       "explicacion": "Cada unidad entre la cantidad transada y la de equilibrio deja una ganancia sin realizar, y la suma de todas esas ganancias ES la pérdida de eficiencia social. Por eso el tope no solo encarece: destruye intercambios que convenían a los dos lados."
@@ -102,7 +102,7 @@
       "opciones": [
         "Sobreproducción de 3: sobra crédito en el mercado",
         "No pasa nada: el tope queda por encima del equilibrio",
-        "ESCASEZ de 3: al 8 % las familias solo ofrecen 3 de ahorro y las empresas quieren 6",
+        "Escasez de 3: al 8 % las familias solo ofrecen 3 de ahorro y las empresas quieren 6",
         "Escasez de 6"
       ],
       "correcta": 2,
@@ -129,7 +129,7 @@
         "Sí, en los tres puntos",
         "Solo en el primero: la cantidad transada sí cae",
         "Solo en el tercero: la PES sí es la misma",
-        "En NINGUNO: con la oferta vertical la cantidad transada NO cae, la escasez es MENOR que en el típico y la PES es CERO"
+        "En ninguno: con la oferta vertical la cantidad transada no cae, la escasez es menor que en el típico y la PES es cero"
       ],
       "correcta": 3,
       "explicacion": "Una oferta perfectamente inelástica ofrece lo mismo a cualquier precio, así que el techo no reduce la cantidad: solo traslada excedente del productor al consumidor. Y sin caída de cantidad no hay intercambios perdidos, por eso la PES desaparece."

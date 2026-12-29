@@ -38,7 +38,7 @@
         "Verdadero: crecer abarata la producción, así que el costo total baja",
         "Verdadero: por eso se llaman economías, porque la empresa gasta menos en total",
         "Falso: en economías a escala el costo total sube más rápido que la producción",
-        "Falso: el costo total nunca cae; crece más LENTO que la producción, y lo que baja es el costo medio"
+        "Falso: el costo total nunca cae; crece más lento que la producción, y lo que baja es el costo medio"
       ],
       "correcta": 3,
       "explicacion": "Producir más siempre cuesta más: el CT nunca baja. En economías a escala crece más lento que Q, así que el costo por unidad (CMe = CT/Q) cae. Cuando el CT empieza a crecer más rápido, el CMe sube: son las deseconomías a escala."

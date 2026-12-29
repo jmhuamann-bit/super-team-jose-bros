@@ -9,7 +9,7 @@
       "nivel": "reconocimiento",
       "enunciado": "¿Qué mide la elasticidad INGRESO?",
       "opciones": [
-        "La sensibilidad de la cantidad demandada ante cambios en el INGRESO del consumidor",
+        "La sensibilidad de la cantidad demandada ante cambios en el ingreso del consumidor",
         "La sensibilidad de la cantidad ante cambios en el precio del bien",
         "Cuánto ingreso recibe el vendedor por sus ventas",
         "La sensibilidad de la oferta ante el precio"
@@ -25,7 +25,7 @@
         "Ei < 0 superior · Ei > 1 inferior",
         "Todos los positivos son de lujo",
         "Ei = 0 no existe, siempre hay reacción",
-        "Ei < 0 INFERIOR · Ei = 0 normal límite · entre 0 y 1 NORMAL · Ei > 1 SUPERIOR o de lujo"
+        "Ei < 0 inferior · Ei = 0 normal límite · entre 0 y 1 normal · Ei > 1 superior o de lujo"
       ],
       "correcta": 3,
       "explicacion": "El único con signo negativo es el inferior: te sube el sueldo y compras MENOS. El normal límite es el que ni se inmuta, como los litros de agua que tomas al día."
@@ -49,7 +49,7 @@
       "enunciado": "Te ascienden y tu INGRESO sube 100 %. Con eso, la cantidad de jamonadas que consumes cae 100 %.\n\n¿Cuál es la elasticidad y qué tipo de bien es?",
       "opciones": [
         "Ei = 1, normal",
-        "Ei = −1, bien INFERIOR",
+        "Ei = −1, bien inferior",
         "Ei = 0, normal límite",
         "Ei = 100, superior"
       ],
@@ -64,7 +64,7 @@
         "Ei = −3, bien inferior",
         "Ei = −0,33, bien inferior",
         "Ei = 0,33, bien normal",
-        "Ei = 3, bien SUPERIOR o de lujo"
+        "Ei = 3, bien superior o de lujo"
       ],
       "correcta": 3,
       "explicacion": "Ei = −60 / −20 = +3. Los dos signos se cancelan y queda positiva. Tiene sentido: si al bajarte el sueldo lo primero que recortas es ese bien, era un lujo."
@@ -113,7 +113,7 @@
       "nivel": "aplicacion",
       "enunciado": "JEFE 2/3. La cantidad pasó de 25 a 20 mientras el ingreso subía 50 %.\n\n¿Cuál es la elasticidad ingreso y qué tipo de bien es?",
       "opciones": [
-        "Ei = −0,4, bien INFERIOR",
+        "Ei = −0,4, bien inferior",
         "Ei = −2,5, bien inferior",
         "Ei = 0,4, bien normal",
         "Ei = −5, bien inferior"
@@ -129,7 +129,7 @@
         "La del nuevo equilibrio, porque es donde termina el mercado",
         "Las dos, según cómo lo pidan",
         "El promedio de ambas",
-        "La del PRECIO ORIGINAL (0,625): en el nuevo equilibrio ya se movieron el precio y la cantidad a la vez, y ahí no sabrías cuánto fue por el ingreso"
+        "La del precio original (0,625): en el nuevo equilibrio ya se movieron el precio y la cantidad a la vez, y ahí no sabrías cuánto fue por el ingreso"
       ],
       "correcta": 3,
       "explicacion": "La elasticidad ingreso quiere aislar el efecto del INGRESO. Si dejas que el precio también se mueva, el número mezcla dos causas. Por eso congelas el precio viejo y lees la nueva demanda ahí."
